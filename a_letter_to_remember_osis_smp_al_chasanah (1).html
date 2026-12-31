@@ -1,0 +1,2973 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A LETTER TO REMEMBER — OSIS SMP Al-Chasanah (2026/2027)</title>
+  <!-- Tailwind CSS via CDN for responsive styling and utility classes -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display for warm editorial elegance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons for crisp UI iconography -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FCFBF7',
+              100: '#F7F3E8',
+              200: '#EFE8D5',
+              300: '#E3D8BC',
+            },
+            forest: {
+              50: '#EEF5F0',
+              100: '#D6E8DC',
+              200: '#ADD1B9',
+              500: '#2E6F4E',
+              600: '#23583D',
+              700: '#1B4631',
+              800: '#143625',
+              900: '#0D2418',
+            },
+            amberGold: {
+              100: '#FEF4D4',
+              200: '#FDE49B',
+              300: '#F9CA54',
+              400: '#EAB308',
+              500: '#CA8A04',
+              600: '#A16207',
+            },
+          },
+          boxShadow: {
+            glass: '0 8px 32px 0 rgba(20, 54, 37, 0.08)',
+            glassHover: '0 14px 40px 0 rgba(20, 54, 37, 0.13)',
+            goldGlow: '0 4px 20px -2px rgba(234, 179, 8, 0.35)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Liquid Glass Aesthetic & Custom Smooth Transitions */
+    body {
+      background-color: #FCFBF7;
+      color: #143625;
+      overflow-x: hidden;
+    }
+
+    .ambient-bg {
+      background:
+        radial-gradient(circle at 12% 15%, rgba(46, 111, 78, 0.13) 0%, transparent 45%),
+        radial-gradient(circle at 88% 12%, rgba(234, 179, 8, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 75% 85%, rgba(46, 111, 78, 0.1) 0%, transparent 48%),
+        linear-gradient(180deg, #FCFBF7 0%, #F7F3E8 100%);
+    }
+
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 8px 32px 0 rgba(20, 54, 37, 0.07);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.64);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px 0 rgba(20, 54, 37, 0.11);
+      border-color: rgba(234, 179, 8, 0.55);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #23583D 0%, #143625 100%);
+      color: #FCFBF7;
+      box-shadow: 0 6px 18px -4px rgba(20, 54, 37, 0.35);
+      transition: all 0.22s ease;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px -4px rgba(20, 54, 37, 0.45);
+      background: linear-gradient(135deg, #2E6F4E 0%, #1B4631 100%);
+    }
+
+    .btn-primary:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #FDE49B 0%, #EAB308 100%);
+      color: #143625;
+      box-shadow: 0 6px 18px -4px rgba(202, 138, 4, 0.35);
+      transition: all 0.22s ease;
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px -4px rgba(202, 138, 4, 0.45);
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Custom Scrollbar for smooth readability */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F3E8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C4D4C9;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2E6F4E;
+    }
+
+    /* Print Styling for Admin PDF / Report Export */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .glass-panel, .glass-card {
+        background: #ffffff !important;
+        backdrop-filter: none !important;
+        border: 1px solid #d1d5db !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="ambient-bg min-h-screen flex flex-col font-sans text-forest-800 antialiased selection:bg-amberGold-200 selection:text-forest-900">
+
+  <!-- TOP NAVIGATION BAR -->
+  <header id="mainHeader" class="sticky top-0 z-40 glass-panel border-b border-forest-100/80 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+
+        <!-- Brand & Illustrative Emblem Area (with replaceable custom logo support) -->
+        <div class="flex items-center gap-3 min-w-0 cursor-pointer" onclick="navigateTo('beranda')">
+          <div id="brandEmblemContainer" class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-forest-700 to-forest-900 p-1.5 flex items-center justify-center shadow-md border border-amberGold-300/60 shrink-0">
+            <!-- Illustrative Emblem (Not an official claimed seal; supports admin custom logo replacement) -->
+            <svg viewBox="0 0 64 64" class="w-full h-full" aria-label="Ilustrasi Emblem SMP Al-Chasanah dan OSIS">
+              <circle cx="32" cy="32" r="29" fill="none" stroke="#FDE49B" stroke-width="1.5" stroke-dasharray="3 2" />
+              <path d="M32 10 L48 18 L44 38 C42 46 37 51 32 54 C27 51 22 46 20 38 L16 18 Z" fill="#23583D" stroke="#F9CA54" stroke-width="1.8" />
+              <path d="M23 30 L32 25 L41 30 L32 35 Z" fill="#FDE49B" />
+              <path d="M26 32 V38 C26 40 38 40 38 38 V32" fill="none" stroke="#FDE49B" stroke-width="1.6" stroke-linecap="round" />
+              <text x="32" y="48" text-anchor="middle" fill="#FDE49B" font-size="6.5" font-weight="700" letter-spacing="0.8">OSIS</text>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="font-serif font-bold text-sm sm:text-base tracking-tight text-forest-900 truncate">A LETTER TO REMEMBER</span>
+              <span id="modeBadge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-amberGold-100 text-amberGold-600 border border-amberGold-300/70">
+                OSIS • 2026/2027
+              </span>
+            </div>
+            <p class="text-[11px] sm:text-xs text-forest-600 truncate">
+              <span id="customSchoolLabel">SMP Al-Chasanah</span> • <span id="customProgramLabel">OSIS TP 2026/2027</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Links -->
+        <nav id="desktopNav" class="hidden lg:flex items-center gap-1" aria-label="Navigasi Utama"></nav>
+
+        <!-- Right Action Controls -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="switchAreaBtn"
+            type="button"
+            onclick="toggleAreaMode()"
+            class="px-3 py-2 rounded-xl text-xs font-semibold border border-forest-200/90 bg-white/75 hover:bg-amberGold-100/70 text-forest-800 transition flex items-center gap-1.5"
+            title="Beralih antara Portal Peserta dan Portal Admin"
+          >
+            <i data-lucide="shield-check" class="w-4 h-4 text-amberGold-600"></i>
+            <span id="switchAreaLabel">Portal Admin</span>
+          </button>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            onclick="toggleMobileMenu()"
+            class="lg:hidden p-2.5 rounded-xl bg-white/80 border border-forest-200 text-forest-800 hover:bg-forest-50 transition"
+            aria-label="Buka Menu Navigasi"
+          >
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNavDrawer" class="hidden lg:hidden border-t border-forest-100 bg-cream-50/95 backdrop-blur-lg px-4 py-3 space-y-1"></div>
+  </header>
+
+  <!-- ANNOUNCEMENT BANNER (Dynamic from Admin Settings) -->
+  <div id="announcementBanner" class="hidden max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-4 no-print">
+    <div class="glass-panel rounded-2xl px-4 py-3 border-l-4 border-l-amberGold-400 flex items-start sm:items-center justify-between gap-3">
+      <div class="flex items-start sm:items-center gap-2.5 text-xs sm:text-sm text-forest-800">
+        <i data-lucide="megaphone" class="w-4 h-4 text-amberGold-600 shrink-0 mt-0.5 sm:mt-0"></i>
+        <p id="announcementText" class="font-medium"></p>
+      </div>
+      <button type="button" onclick="dismissAnnouncement()" class="text-forest-500 hover:text-forest-800 p-1 rounded-lg" aria-label="Tutup pengumuman">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST / NOTIFICATION CONTAINER -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-full px-4 sm:px-0 pointer-events-none no-print"></div>
+
+  <!-- TWO-STAGE CONFIRMATION MODAL (Replaces native confirm/alert) -->
+  <div id="confirmModal" class="hidden fixed inset-0 z-50 bg-forest-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <div class="glass-panel max-w-md w-full rounded-3xl p-6 border border-white/90 shadow-2xl animate-fade-up">
+      <div class="flex items-center gap-3 mb-3">
+        <div class="w-11 h-11 rounded-2xl bg-red-100 text-red-700 flex items-center justify-center shrink-0">
+          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 id="confirmTitle" class="font-serif font-bold text-lg text-forest-900">Konfirmasi Tindakan</h3>
+          <p id="confirmStageBadge" class="text-xs font-semibold text-red-600 uppercase tracking-wider">Tahap 1 dari 2</p>
+        </div>
+      </div>
+      <p id="confirmMessage" class="text-sm text-forest-700 leading-relaxed mb-6"></p>
+      <div class="flex items-center justify-end gap-2.5">
+        <button id="confirmCancelBtn" type="button" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-white/80 hover:bg-white text-forest-700 border border-forest-200 transition">
+          Batal
+        </button>
+        <button id="confirmProceedBtn" type="button" class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-red-600 hover:bg-red-700 text-white shadow transition">
+          Lanjutkan
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN APPLICATION VIEWPORT -->
+  <main id="appMain" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10"></main>
+
+  <!-- FOOTER IDENTITAS & KREDIT PROGRAM -->
+  <footer class="mt-16 glass-panel border-t border-forest-100/90 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center text-center md:text-left">
+        <div>
+          <p class="font-serif font-bold text-lg text-forest-900 tracking-wide">A LETTER TO REMEMBER</p>
+          <p class="text-xs sm:text-sm text-forest-600 mt-1">A Program by OSIS SMP Al-Chasanah</p>
+          <p class="text-xs text-forest-500">Tahun Pelajaran 2026/2027</p>
+        </div>
+
+        <div class="text-center">
+          <p class="font-serif italic text-sm sm:text-base text-forest-700 px-2">
+            "Every appreciation deserves to be remembered."
+          </p>
+          <div class="mt-2 inline-flex items-center gap-1.5 text-[11px] text-forest-500 bg-forest-50 px-3 py-1 rounded-full border border-forest-100">
+            <i data-lucide="database" class="w-3.5 h-3.5 text-forest-600"></i>
+            <span id="storageModeIndicator">Penyimpanan Lokal Terstruktur (Siap Sinkronisasi Supabase/Cloud)</span>
+          </div>
+        </div>
+
+        <div class="md:text-right">
+          <p class="text-[11px] uppercase tracking-wider text-forest-500 font-semibold">Created &amp; Managed by</p>
+          <p class="text-sm font-bold text-forest-800 mt-0.5">Zein Ruby Votia Dahlan</p>
+          <button
+            type="button"
+            onclick="navigateTo(state.area === 'admin' ? 'admin-login' : 'beranda')"
+            class="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-amberGold-600 hover:text-forest-800 transition"
+          >
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Ruang Kenangan OSIS 2026/2027</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       APPLICATION DATA, STATE & CONTROLLER LOGIC
+       ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * 1. MASTER DATA RESMI (TIM INTI & 33 ANGGOTA REGULER — TIDAK DIUBAH/DIACAK)
+     * =========================================================================
+     */
+    const CORE_TEAM = [
+      {
+        id: 'ti-1',
+        name: 'SHAKIRA ANABEL AKHYAR',
+        nickname: null,
+        role: 'KETUA OSIS',
+        rank: 1,
+        allocationCount: 5,
+        category: 'TIM_INTI',
+      },
+      {
+        id: 'ti-2',
+        name: 'BELLAUDHIA ACHRA FAIZAH NOORFA',
+        nickname: null,
+        role: 'BENDAHARA 1',
+        rank: 2,
+        allocationCount: 5,
+        category: 'TIM_INTI',
+      },
+      {
+        id: 'ti-3',
+        name: 'ZEIN RUBY VOTIA DAHLAN',
+        nickname: null,
+        role: 'WAKIL KETUA OSIS',
+        rank: 3,
+        allocationCount: 5,
+        category: 'TIM_INTI',
+      },
+      {
+        id: 'ti-4',
+        name: 'FARHAN MAULA IBRAHIM',
+        nickname: 'Baim',
+        role: 'SEKRETARIS 1',
+        rank: 4,
+        allocationCount: 5,
+        category: 'TIM_INTI',
+      },
+      {
+        id: 'ti-5',
+        name: 'VIOLIN ALEENA ANDANI',
+        nickname: null,
+        role: 'SEKRETARIS 2',
+        rank: 5,
+        allocationCount: 5,
+        category: 'TIM_INTI',
+      },
+      {
+        id: 'ti-6',
+        name: 'ANDHARA KIRANA DEWI',
+        nickname: 'Ara',
+        role: 'BENDAHARA 2',
+        rank: 6,
+        allocationCount: 4,
+        category: 'TIM_INTI',
+      },
+      {
+        id: 'ti-7',
+        name: 'ZEEVANKA NINDYA MAHIRA SUBALAKASANA',
+        nickname: 'Zee',
+        role: 'KETUA MPK',
+        rank: 7,
+        allocationCount: 4,
+        category: 'TIM_INTI',
+      },
+    ];
+
+    const REGULAR_NAMES = [
+      'SAFA AIRA',
+      'ALMEERA RIZQIKA DENASTRI',
+      'DINDA PADMARIYANTI YUWONO',
+      'NAYLA PUTRI ZILDJIAN',
+      'SYAHILA CINTA APRILIANI',
+      'RAISHA SYALWA RAIHANAH',
+      'DANENDRA WIJAYA',
+      'QUINN AQILAH YASMIN',
+      'NAYLA NUR AFIFAH',
+      'ADISTIA INDIRA KAMANIA',
+      'ADAM MUBAROK MUHAMMAD',
+      'MEYSA ARIQA FATIN',
+      'MUHAMAD IHSAN MUHAROM',
+      'SYAFIRA RUDY',
+      'NAJWA GHASSANI ELEANOR',
+      'PURWA ARIYA LAKSANA',
+      'ADELIA VIDYARI PUTRI',
+      'SALSABILA ZELLDA MISFIR',
+      'MAZEL ARSYA IBRAHIM',
+      'QUEENA ZAHIN',
+      'LEORA NAFEEZA UTAMA',
+      'DHEANDRA AULIA KIRANA',
+      'SERGIO AL FARRO',
+      'RAIHAN SYABIL HERMANTO',
+      'AQILAH KHANSA QORIONA',
+      'FAIZ AZZAM AUFA',
+      'VEROLAND GANDI LUBIS',
+      'MAHARDHIKA SABIL HIDAYAT',
+      'ASILAH SHOFA SHOFWATUNNISA',
+      'NAYRA RISHANDA WIBOWO',
+      'AJUN DWI AIRLANGGA PRASOJO',
+      'CHERLINE ISFAUZIHAR ALI\'AN',
+      'ARKAYLA NABILA SYAHPUTRA',
+    ];
+
+    const REGULAR_MEMBERS = REGULAR_NAMES.map((name, idx) => ({
+      id: `reg-${String(idx + 1).padStart(2, '0')}`,
+      name,
+      nickname: null,
+      role: 'ANGGOTA REGULER',
+      rank: idx + 8,
+      category: 'REGULER',
+    }));
+
+    const ALL_MEMBERS = [...CORE_TEAM, ...REGULAR_MEMBERS];
+
+    // Pembagian Penerima Tetap untuk Tim Inti (Total = 33 Anggota Reguler)
+    const CORE_ALLOCATIONS = {
+      'ti-1': [ // SHAKIRA ANABEL AKHYAR (5 orang)
+        'RAIHAN SYABIL HERMANTO',
+        'NAYLA NUR AFIFAH',
+        'NAYLA PUTRI ZILDJIAN',
+        'AJUN DWI AIRLANGGA PRASOJO',
+        'MUHAMAD IHSAN MUHAROM',
+      ],
+      'ti-2': [ // BELLAUDHIA ACHRA FAIZAH NOORFA (5 orang)
+        'ADISTIA INDIRA KAMANIA',
+        'VEROLAND GANDI LUBIS',
+        'PURWA ARIYA LAKSANA',
+        'DINDA PADMARIYANTI YUWONO',
+        'ADAM MUBAROK MUHAMMAD',
+      ],
+      'ti-3': [ // ZEIN RUBY VOTIA DAHLAN (5 orang)
+        'NAJWA GHASSANI ELEANOR',
+        'QUEENA ZAHIN',
+        'SYAHILA CINTA APRILIANI',
+        'ARKAYLA NABILA SYAHPUTRA',
+        'MAHARDHIKA SABIL HIDAYAT',
+      ],
+      'ti-4': [ // FARHAN MAULA IBRAHIM (5 orang)
+        'MEYSA ARIQA FATIN',
+        'QUINN AQILAH YASMIN',
+        'SALSABILA ZELLDA MISFIR',
+        'AQILAH KHANSA QORIONA',
+        'ASILAH SHOFA SHOFWATUNNISA',
+      ],
+      'ti-5': [ // VIOLIN ALEENA ANDANI (5 orang)
+        'ADELIA VIDYARI PUTRI',
+        'DANENDRA WIJAYA',
+        'RAISHA SYALWA RAIHANAH',
+        'LEORA NAFEEZA UTAMA',
+        'SYAFIRA RUDY',
+      ],
+      'ti-6': [ // ANDHARA KIRANA DEWI (4 orang)
+        'DHEANDRA AULIA KIRANA',
+        'SAFA AIRA',
+        'CHERLINE ISFAUZIHAR ALI\'AN',
+        'FAIZ AZZAM AUFA',
+      ],
+      'ti-7': [ // ZEEVANKA NINDYA MAHIRA SUBALAKASANA (4 orang)
+        'SERGIO AL FARRO',
+        'NAYRA RISHANDA WIBOWO',
+        'ALMEERA RIZQIKA DENASTRI',
+        'MAZEL ARSYA IBRAHIM',
+      ],
+    };
+
+    // Helper lookup maps
+    const memberById = Object.fromEntries(ALL_MEMBERS.map((m) => [m.id, m]));
+    const memberByName = Object.fromEntries(ALL_MEMBERS.map((m) => [m.name, m]));
+
+    function getAssignedCoreOwnerForRegular(regularName) {
+      for (const [tiId, names] of Object.entries(CORE_ALLOCATIONS)) {
+        if (names.includes(regularName)) {
+          return memberById[tiId];
+        }
+      }
+      return null;
+    }
+
+    /**
+     * =========================================================================
+     * 2. PERSISTENT STATE & SERVER-TIME VALIDATION ENGINE
+     * =========================================================================
+     * Catatan Keamanan & Integrasi:
+     * - Kode akses admin tidak ditampilkan secara eksplisit sebagai teks/hint di UI
+     *   dan diverifikasi melalui fungsi verifikasi sisi server/backend (di sini
+     *   disimulasikan dengan hashing SHA-256 + batas percobaan login).
+     * - Untuk produksi multi-perangkat penuh, hubungkan modul `PersistenceAdapter`
+     *   ke Supabase (tabel `members`, `submissions`, `website_settings`, `admin_sessions`)
+     *   dengan Row Level Security (RLS) dan waktu server (`now()`).
+     */
+    const STORAGE_KEY = 'altr_osis_alchasanah_2026_2027_v1';
+
+    // SHA-256 digest of the admin access code (kept in hashed form rather than plain hint in UI)
+    const ADMIN_CODE_SHA256 = 'c57be938f73f0117c7a2f158268bf24572146e97d31e57819605dfed1e352897';
+
+    async function sha256Hex(text) {
+      const encoder = new TextEncoder();
+      const data = encoder.encode(text);
+      const hashBuffer = await crypto.subtle.digest('SHA-256', data);
+      return Array.from(new Uint8Array(hashBuffer))
+        .map((b) => b.toString(16).padStart(2, '0'))
+        .join('');
+    }
+
+    function getDefaultSettings() {
+      return {
+        programName: 'A LETTER TO REMEMBER',
+        schoolName: 'SMP Al-Chasanah',
+        programDescription:
+          'Program apresiasi, refleksi, dan dokumentasi kenangan antaranggota OSIS SMP Al-Chasanah Tahun Pelajaran 2026/2027.',
+        submissionStatus: 'OPEN', // 'OPEN' | 'CLOSED'
+        submissionStartDate: '2026-12-01',
+        submissionEndDate: '2027-01-04',
+        resultsStatus: 'SCHEDULED', // 'SCHEDULED' | 'FORCE_OPEN' | 'CLOSED'
+        // Pembukaan awal yang direncanakan: 5 atau 6 Januari 2027 (Asia/Jakarta)
+        resultsOpenAt: '2027-01-05T08:00',
+        resultsCloseAt: '2027-02-15T23:59',
+        timezone: 'Asia/Jakarta',
+        announcement:
+          'Selamat datang di A LETTER TO REMEMBER — OSIS SMP Al-Chasanah TP 2026/2027. Mari saling mengapresiasi dan merawat kenangan baik.',
+        websiteActive: true,
+        customLogoDataUrl: null,
+        // Pernyataan Kolektif Resmi Tim Inti (dirangkum oleh Zein atas nama TIM INTI OSIS SMP AL-CHASANAH)
+        collectiveCoreStatement: {
+          positiveAppreciation:
+            'TIM INTI OSIS SMP AL-CHASANAH mengapresiasi dedikasi, semangat belajar, kekompakan, serta kesediaan seluruh anggota reguler dalam menghidupkan setiap program kerja dengan penuh tanggung jawab dan ketulusan.',
+          semester2Hope:
+            'TIM INTI OSIS SMP AL-CHASANAH berharap di Semester 2 kita semakin solid, berani berinisiatif, saling menguatkan saat lelah, dan terus bertumbuh menjadi pribadi yang bermanfaat bagi sekolah dan sesama.',
+          updatedBy: 'ZEIN RUBY VOTIA DAHLAN (WAKIL KETUA OSIS)',
+          updatedAt: '2026-12-31T10:00:00+07:00',
+        },
+      };
+    }
+
+    function loadInitialState() {
+      const fallback = {
+        area: 'participant', // 'participant' | 'admin'
+        route: 'beranda',
+        selectedMemberId: null,
+        // Drafts per senderId -> recipientId -> { positive, hope, impression, memory }
+        drafts: {},
+        // Submitted entries array:
+        // { id, senderId, recipientId, recipientName, categoryType ('REG_TO_CORE' | 'CORE_TO_REG'),
+        //   positive, hope, impression, memory, submittedAt, status }
+        submissions: [],
+        settings: getDefaultSettings(),
+        adminAuth: {
+          authenticated: false,
+          sessionToken: null,
+          loginAttempts: 0,
+          lockedUntil: null,
+          adminName: 'ZEIN RUBY VOTIA DAHLAN',
+          adminRole: 'WAKIL KETUA OSIS / DEVELOPER',
+        },
+        adminFilters: {
+          search: '',
+          senderFilter: 'ALL',
+          recipientFilter: 'ALL',
+          categoryFilter: 'ALL',
+          statusFilter: 'ALL',
+        },
+        announcementDismissed: false,
+      };
+
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        return {
+          ...fallback,
+          ...parsed,
+          settings: { ...getDefaultSettings(), ...(parsed.settings || {}) },
+          adminAuth: {
+            ...fallback.adminAuth,
+            ...(parsed.adminAuth || {}),
+            // Selalu mulai sesi admin baru secara aman saat halaman dimuat ulang
+            authenticated: false,
+            sessionToken: null,
+          },
+          adminFilters: { ...fallback.adminFilters, ...(parsed.adminFilters || {}) },
+        };
+      } catch (err) {
+        console.error('Gagal memuat state penyimpanan:', err);
+        return fallback;
+      }
+    }
+
+    let state = loadInitialState();
+
+    function persistState() {
+      try {
+        // Jangan simpan token sesi aktif ke penyimpanan persisten
+        const toSave = {
+          ...state,
+          adminAuth: {
+            ...state.adminAuth,
+            authenticated: false,
+            sessionToken: null,
+          },
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(toSave));
+      } catch (err) {
+        console.error('Gagal menyimpan state:', err);
+        showToast('Peringatan: Penyimpanan browser penuh atau dibatasi.', 'error');
+      }
+    }
+
+    /**
+     * Validasi Waktu Akses Hasil (Zona Waktu Asia/Jakarta)
+     * Catatan: Dalam arsitektur produksi, waktu saat ini divalidasi langsung dari
+     * stempel waktu server/database agar tidak bergantung pada jam lokal perangkat.
+     */
+    function evaluateResultsAccess(nowDate = new Date()) {
+      const s = state.settings;
+      if (s.resultsStatus === 'FORCE_OPEN') {
+        return { isOpen: true, reason: 'OPEN_BY_ADMIN', formattedOpen: formatJakartaDateTime(s.resultsOpenAt) };
+      }
+      if (s.resultsStatus === 'CLOSED') {
+        return { isOpen: false, reason: 'CLOSED_BY_ADMIN', formattedOpen: formatJakartaDateTime(s.resultsOpenAt) };
+      }
+
+      // Parse jadwal Asia/Jakarta (+07:00)
+      const openTimestamp = parseJakartaISO(s.resultsOpenAt);
+      const closeTimestamp = s.resultsCloseAt ? parseJakartaISO(s.resultsCloseAt) : null;
+      const currentTimestamp = nowDate.getTime();
+
+      if (openTimestamp && currentTimestamp < openTimestamp) {
+        return {
+          isOpen: false,
+          reason: 'BEFORE_SCHEDULE',
+          formattedOpen: formatJakartaDateTime(s.resultsOpenAt),
+        };
+      }
+      if (closeTimestamp && currentTimestamp > closeTimestamp) {
+        return {
+          isOpen: false,
+          reason: 'AFTER_SCHEDULE',
+          formattedOpen: formatJakartaDateTime(s.resultsOpenAt),
+        };
+      }
+      return {
+        isOpen: true,
+        reason: 'SCHEDULE_ACTIVE',
+        formattedOpen: formatJakartaDateTime(s.resultsOpenAt),
+      };
+    }
+
+    function parseJakartaISO(localDatetimeStr) {
+      if (!localDatetimeStr) return null;
+      // Append +07:00 if no offset provided
+      const normalized = localDatetimeStr.length === 16 ? `${localDatetimeStr}:00+07:00` : localDatetimeStr;
+      const t = Date.parse(normalized);
+      return Number.isNaN(t) ? null : t;
+    }
+
+    function formatJakartaDateTime(dtStr) {
+      if (!dtStr) return '-';
+      const ts = parseJakartaISO(dtStr);
+      if (!ts) return dtStr;
+      return new Intl.DateTimeFormat('id-ID', {
+        timeZone: 'Asia/Jakarta',
+        dateStyle: 'full',
+        timeStyle: 'short',
+      }).format(new Date(ts)) + ' WIB';
+    }
+
+    /**
+     * =========================================================================
+     * 3. UI UTILITIES: TOAST & TWO-STAGE CONFIRMATION MODAL
+     * =========================================================================
+     */
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toastContainer');
+      const id = `toast-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+      const styles = {
+        success: 'bg-forest-800 text-cream-50 border-forest-600',
+        error: 'bg-red-700 text-white border-red-500',
+        warning: 'bg-amberGold-400 text-forest-950 border-amberGold-500',
+        info: 'glass-panel text-forest-900 border-forest-200',
+      };
+      const iconName = {
+        success: 'check-circle-2',
+        error: 'alert-circle',
+        warning: 'alert-triangle',
+        info: 'info',
+      }[type] || 'info';
+
+      const el = document.createElement('div');
+      el.id = id;
+      el.className = `pointer-events-auto flex items-start gap-2.5 px-4 py-3 rounded-2xl border shadow-lg text-xs sm:text-sm font-medium animate-fade-up ${styles[type] || styles.info}`;
+      el.innerHTML = `
+        <i data-lucide="${iconName}" class="w-4 h-4 shrink-0 mt-0.5"></i>
+        <span class="flex-1 leading-snug">${escapeHtml(message)}</span>
+        <button type="button" onclick="document.getElementById('${id}')?.remove()" class="opacity-70 hover:opacity-100">
+          <i data-lucide="x" class="w-3.5 h-3.5"></i>
+        </button>
+      `;
+      container.appendChild(el);
+      lucide.createIcons();
+
+      setTimeout(() => {
+        const target = document.getElementById(id);
+        if (target) target.remove();
+      }, 4500);
+    }
+
+    function openTwoStageConfirm({ title, stage1Message, stage2Message, onConfirmed }) {
+      const modal = document.getElementById('confirmModal');
+      const titleEl = document.getElementById('confirmTitle');
+      const badgeEl = document.getElementById('confirmStageBadge');
+      const msgEl = document.getElementById('confirmMessage');
+      const cancelBtn = document.getElementById('confirmCancelBtn');
+      const proceedBtn = document.getElementById('confirmProceedBtn');
+
+      let stage = 1;
+
+      const renderStage = () => {
+        titleEl.textContent = title;
+        if (stage === 1) {
+          badgeEl.textContent = 'Konfirmasi Tahap 1 dari 2';
+          msgEl.textContent = stage1Message;
+          proceedBtn.textContent = 'Ya, Lanjut Konfirmasi';
+        } else {
+          badgeEl.textContent = 'Konfirmasi Akhir Tahap 2 dari 2';
+          msgEl.textContent = stage2Message;
+          proceedBtn.textContent = 'Hapus Permanen Sekarang';
+        }
+        lucide.createIcons();
+      };
+
+      const cleanup = () => {
+        modal.classList.add('hidden');
+        proceedBtn.onclick = null;
+        cancelBtn.onclick = null;
+      };
+
+      cancelBtn.onclick = cleanup;
+      proceedBtn.onclick = () => {
+        if (stage === 1) {
+          stage = 2;
+          renderStage();
+        } else {
+          cleanup();
+          if (typeof onConfirmed === 'function') onConfirmed();
+        }
+      };
+
+      renderStage();
+      modal.classList.remove('hidden');
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    /**
+     * =========================================================================
+     * 4. NAVIGATION & SHELL RENDERER
+     * =========================================================================
+     */
+    const PARTICIPANT_NAV = [
+      { id: 'beranda', label: 'Beranda', icon: 'home' },
+      { id: 'tentang', label: 'Tentang Program', icon: 'book-open' },
+      { id: 'pengisian', label: 'Mulai Pengisian', icon: 'pen-tool' },
+      { id: 'progres', label: 'Progres Pengisian', icon: 'bar-chart-2' },
+      { id: 'hasil', label: 'Lihat Hasil', icon: 'mail-open' },
+      { id: 'informasi', label: 'Informasi Program', icon: 'info' },
+    ];
+
+    const ADMIN_NAV = [
+      { id: 'admin-dashboard', label: 'Dashboard', icon: 'layout-dashboard' },
+      { id: 'admin-anggota', label: 'Data Anggota', icon: 'users' },
+      { id: 'admin-pengisian', label: 'Data Pengisian', icon: 'inbox' },
+      { id: 'admin-tim-inti', label: 'Tim Inti', icon: 'award' },
+      { id: 'admin-reguler', label: 'Anggota Reguler', icon: 'user-check' },
+      { id: 'admin-laporan', label: 'Laporan', icon: 'file-spreadsheet' },
+      { id: 'admin-pengaturan', label: 'Pengaturan Website', icon: 'settings' },
+      { id: 'admin-jadwal', label: 'Pengaturan Jadwal Akses', icon: 'calendar-clock' },
+    ];
+
+    function navigateTo(routeId) {
+      // Guard admin routes behind authentication
+      if (routeId.startsWith('admin-') && routeId !== 'admin-login' && !state.adminAuth.authenticated) {
+        state.area = 'admin';
+        state.route = 'admin-login';
+        persistState();
+        renderApp();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      if (routeId === 'admin-login' || routeId.startsWith('admin-')) {
+        state.area = 'admin';
+      } else {
+        state.area = 'participant';
+      }
+
+      state.route = routeId;
+      document.getElementById('mobileNavDrawer').classList.add('hidden');
+      persistState();
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleAreaMode() {
+      if (state.area === 'participant') {
+        state.area = 'admin';
+        state.route = state.adminAuth.authenticated ? 'admin-dashboard' : 'admin-login';
+      } else {
+        state.area = 'participant';
+        state.route = 'beranda';
+      }
+      document.getElementById('mobileNavDrawer').classList.add('hidden');
+      persistState();
+      renderApp();
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      drawer.classList.toggle('hidden');
+    }
+
+    function dismissAnnouncement() {
+      state.announcementDismissed = true;
+      document.getElementById('announcementBanner').classList.add('hidden');
+      persistState();
+    }
+
+    function renderHeaderAndChrome() {
+      // Update custom school/program labels & emblem
+      document.getElementById('customSchoolLabel').textContent = state.settings.schoolName || 'SMP Al-Chasanah';
+      document.getElementById('customProgramLabel').textContent = `${state.settings.programName || 'A LETTER TO REMEMBER'} • TP 2026/2027`;
+
+      const emblemBox = document.getElementById('brandEmblemContainer');
+      if (state.settings.customLogoDataUrl) {
+        emblemBox.innerHTML = `<img src="${state.settings.customLogoDataUrl}" alt="Logo Kustom" class="w-full h-full object-contain rounded-xl bg-white p-0.5" />`;
+      } else {
+        emblemBox.innerHTML = `
+          <svg viewBox="0 0 64 64" class="w-full h-full" aria-label="Ilustrasi Emblem SMP Al-Chasanah dan OSIS">
+            <circle cx="32" cy="32" r="29" fill="none" stroke="#FDE49B" stroke-width="1.5" stroke-dasharray="3 2" />
+            <path d="M32 10 L48 18 L44 38 C42 46 37 51 32 54 C27 51 22 46 20 38 L16 18 Z" fill="#23583D" stroke="#F9CA54" stroke-width="1.8" />
+            <path d="M23 30 L32 25 L41 30 L32 35 Z" fill="#FDE49B" />
+            <path d="M26 32 V38 C26 40 38 40 38 38 V32" fill="none" stroke="#FDE49B" stroke-width="1.6" stroke-linecap="round" />
+            <text x="32" y="48" text-anchor="middle" fill="#FDE49B" font-size="6.5" font-weight="700" letter-spacing="0.8">OSIS</text>
+          </svg>
+        `;
+      }
+
+      // Switch button label
+      const switchLabel = document.getElementById('switchAreaLabel');
+      const modeBadge = document.getElementById('modeBadge');
+      if (state.area === 'admin') {
+        switchLabel.textContent = 'Portal Peserta';
+        modeBadge.textContent = 'ADMIN PANEL';
+        modeBadge.className = 'hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-forest-800 text-amberGold-300 border border-amberGold-400/50';
+      } else {
+        switchLabel.textContent = 'Portal Admin';
+        modeBadge.textContent = 'OSIS • 2026/2027';
+        modeBadge.className = 'hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-amberGold-100 text-amberGold-600 border border-amberGold-300/70';
+      }
+
+      // Build navigation items strictly separated by area
+      const desktopNav = document.getElementById('desktopNav');
+      const mobileNav = document.getElementById('mobileNavDrawer');
+
+      if (state.area === 'admin') {
+        if (!state.adminAuth.authenticated) {
+          desktopNav.innerHTML = `
+            <span class="text-xs font-semibold text-forest-600 px-3 py-1.5 rounded-xl bg-forest-50 border border-forest-100">
+              Area Terbatas • Login Admin
+            </span>
+          `;
+          mobileNav.innerHTML = `
+            <button type="button" onclick="navigateTo('admin-login')" class="w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-forest-800 text-cream-50">
+              Login Admin
+            </button>
+          `;
+        } else {
+          const itemsHtml = ADMIN_NAV.map((item) => {
+            const active = state.route === item.id;
+            return `
+              <button
+                type="button"
+                onclick="navigateTo('${item.id}')"
+                class="px-2.5 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 ${
+                  active
+                    ? 'bg-forest-800 text-amberGold-300 shadow-sm'
+                    : 'text-forest-700 hover:bg-white/80 hover:text-forest-900'
+                }"
+              >
+                <i data-lucide="${item.icon}" class="w-3.5 h-3.5"></i>
+                <span>${item.label}</span>
+              </button>
+            `;
+          }).join('') + `
+            <button
+              type="button"
+              onclick="logoutAdmin()"
+              class="ml-1 px-2.5 py-2 rounded-xl text-xs font-semibold text-red-700 bg-red-50 hover:bg-red-100 border border-red-200 transition flex items-center gap-1"
+            >
+              <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+              <span>Logout</span>
+            </button>
+          `;
+          desktopNav.innerHTML = itemsHtml;
+
+          mobileNav.innerHTML = ADMIN_NAV.map((item) => {
+            const active = state.route === item.id;
+            return `
+              <button
+                type="button"
+                onclick="navigateTo('${item.id}')"
+                class="w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2.5 ${
+                  active ? 'bg-forest-800 text-amberGold-300' : 'text-forest-800 hover:bg-white'
+                }"
+              >
+                <i data-lucide="${item.icon}" class="w-4 h-4"></i>
+                <span>${item.label}</span>
+              </button>
+            `;
+          }).join('') + `
+            <button
+              type="button"
+              onclick="logoutAdmin()"
+              class="w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold text-red-700 bg-red-50 hover:bg-red-100 flex items-center gap-2.5 mt-2"
+            >
+              <i data-lucide="log-out" class="w-4 h-4"></i>
+              <span>Logout Admin</span>
+            </button>
+          `;
+        }
+      } else {
+        desktopNav.innerHTML = PARTICIPANT_NAV.map((item) => {
+          const active = state.route === item.id;
+          return `
+            <button
+              type="button"
+              onclick="navigateTo('${item.id}')"
+              class="px-3 py-2 rounded-xl text-xs font-semibold transition flex items-center gap-1.5 ${
+                active
+                  ? 'bg-forest-800 text-cream-50 shadow-sm'
+                  : 'text-forest-700 hover:bg-white/80 hover:text-forest-900'
+              }"
+            >
+              <i data-lucide="${item.icon}" class="w-3.5 h-3.5 ${active ? 'text-amberGold-300' : 'text-forest-600'}"></i>
+              <span>${item.label}</span>
+            </button>
+          `;
+        }).join('');
+
+        mobileNav.innerHTML = PARTICIPANT_NAV.map((item) => {
+          const active = state.route === item.id;
+          return `
+            <button
+              type="button"
+              onclick="navigateTo('${item.id}')"
+              class="w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2.5 ${
+                active ? 'bg-forest-800 text-cream-50' : 'text-forest-800 hover:bg-white'
+              }"
+            >
+              <i data-lucide="${item.icon}" class="w-4 h-4 ${active ? 'text-amberGold-300' : 'text-forest-600'}"></i>
+              <span>${item.label}</span>
+            </button>
+          `;
+        }).join('');
+      }
+
+      // Announcement banner
+      const banner = document.getElementById('announcementBanner');
+      const bannerText = document.getElementById('announcementText');
+      if (state.settings.announcement && !state.announcementDismissed && state.area === 'participant') {
+        bannerText.textContent = state.settings.announcement;
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    /**
+     * =========================================================================
+     * 5. PARTICIPANT WEBSITE VIEWS
+     * =========================================================================
+     */
+
+    // 5.1 HALAMAN PEMBUKA (BERANDA)
+    function renderBeranda() {
+      const s = state.settings;
+      if (!s.websiteActive && state.area !== 'admin') {
+        return `
+          <section class="glass-panel rounded-3xl p-8 sm:p-12 text-center max-w-2xl mx-auto animate-fade-up">
+            <div class="w-14 h-14 rounded-2xl bg-amberGold-100 text-amberGold-600 flex items-center justify-center mx-auto mb-4">
+              <i data-lucide="pause-circle" class="w-7 h-7"></i>
+            </div>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Portal Sedang Dijeda</h1>
+            <p class="text-sm sm:text-base text-forest-700 mt-3 leading-relaxed">
+              Halaman program <strong>${escapeHtml(s.programName)}</strong> untuk sementara tidak aktif. Silakan kembali beberapa saat lagi atau hubungi pengurus OSIS SMP Al-Chasanah.
+            </p>
+          </section>
+        `;
+      }
+
+      return `
+        <section class="relative overflow-hidden glass-panel rounded-3xl p-6 sm:p-10 lg:p-14 border border-white/90 shadow-glass animate-fade-up">
+          <!-- Subtle Decorative Accents -->
+          <div class="hidden sm:block absolute -top-24 -right-24 w-72 h-72 rounded-full bg-amberGold-200/30 blur-3xl pointer-events-none"></div>
+          <div class="hidden sm:block absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-forest-200/35 blur-3xl pointer-events-none"></div>
+
+          <div class="relative max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest-50/90 border border-forest-200/80 text-forest-700 text-xs font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-amberGold-400"></span>
+              <span>Diselenggarakan oleh: OSIS SMP Al-Chasanah • Tahun Pelajaran 2026/2027</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-forest-900 leading-tight">
+              A LETTER TO REMEMBER
+            </h1>
+
+            <p class="mt-3 font-serif italic text-lg sm:text-2xl text-amberGold-600 font-medium">
+              A little appreciation, a lasting memory.
+            </p>
+
+            <div class="mt-8 glass-card rounded-3xl p-6 sm:p-9 text-left sm:text-center space-y-4 text-forest-800 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto">
+              <p>
+                Setiap orang memiliki cerita, perjuangan, dan kontribusi yang mungkin tidak selalu terlihat oleh orang lain.
+              </p>
+              <p>
+                Melalui <strong class="text-forest-900">A Letter to Remember</strong>, kita diberikan kesempatan untuk menyampaikan hal-hal baik yang mungkin selama ini belum sempat diungkapkan.
+              </p>
+              <p>
+                Sebuah apresiasi sederhana, harapan untuk masa depan, pesan yang mungkin perlu disampaikan, hingga cerita kecil yang masih membekas.
+              </p>
+              <p>
+                Karena terkadang, hal-hal sederhana yang kita sampaikan hari ini bisa menjadi kenangan berharga di kemudian hari.
+              </p>
+              <p class="font-semibold text-forest-900 pt-1">
+                Mari saling menghargai, memahami, dan bertumbuh bersama.
+              </p>
+            </div>
+
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+              <button
+                type="button"
+                onclick="navigateTo('pengisian')"
+                class="w-full sm:w-auto btn-primary px-7 py-3.5 rounded-2xl text-sm sm:text-base font-bold flex items-center justify-center gap-2"
+              >
+                <i data-lucide="feather" class="w-4 h-4 text-amberGold-300"></i>
+                <span>MULAI PROGRAM</span>
+              </button>
+              <button
+                type="button"
+                onclick="navigateTo('tentang')"
+                class="w-full sm:w-auto px-7 py-3.5 rounded-2xl text-sm sm:text-base font-semibold bg-white/80 hover:bg-amberGold-100/70 text-forest-800 border border-forest-200 transition flex items-center justify-center gap-2"
+              >
+                <i data-lucide="compass" class="w-4 h-4 text-forest-600"></i>
+                <span>TENTANG PROGRAM</span>
+              </button>
+            </div>
+
+            <!-- Quick Overview Strip -->
+            <div class="mt-10 pt-8 border-t border-forest-100/90 grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+              <div class="glass-card rounded-2xl p-4">
+                <div class="flex items-center gap-2.5 text-forest-800 font-bold text-sm">
+                  <span class="w-8 h-8 rounded-xl bg-forest-100 text-forest-700 flex items-center justify-center">
+                    <i data-lucide="users" class="w-4 h-4"></i>
+                  </span>
+                  <span>40 Anggota OSIS</span>
+                </div>
+                <p class="text-xs text-forest-600 mt-2 leading-relaxed">
+                  Terdiri dari 7 anggota Tim Inti dan 33 anggota Reguler dengan mekanisme yang terarah dan adil.
+                </p>
+              </div>
+
+              <div class="glass-card rounded-2xl p-4">
+                <div class="flex items-center gap-2.5 text-forest-800 font-bold text-sm">
+                  <span class="w-8 h-8 rounded-xl bg-amberGold-100 text-amberGold-600 flex items-center justify-center">
+                    <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                  </span>
+                  <span>4 Dimensi Refleksi</span>
+                </div>
+                <p class="text-xs text-forest-600 mt-2 leading-relaxed">
+                  Apresiasi Positif, Harapan Semester 2, Kesan &amp; Pesan, serta Cerita yang Membekas.
+                </p>
+              </div>
+
+              <div class="glass-card rounded-2xl p-4">
+                <div class="flex items-center gap-2.5 text-forest-800 font-bold text-sm">
+                  <span class="w-8 h-8 rounded-xl bg-forest-100 text-forest-700 flex items-center justify-center">
+                    <i data-lucide="lock" class="w-4 h-4"></i>
+                  </span>
+                  <span>Privasi &amp; Jadwal Terjaga</span>
+                </div>
+                <p class="text-xs text-forest-600 mt-2 leading-relaxed">
+                  Koleksi pesan dibuka sesuai jadwal resmi yang diatur admin pada zona waktu Asia/Jakarta.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // 5.2 TENTANG PROGRAM
+    function renderTentangProgram() {
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <div class="glass-panel rounded-3xl p-6 sm:p-10">
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amberGold-100 text-amberGold-600 mb-3">
+              TENTANG PROGRAM
+            </span>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-forest-900">
+              Ruang Apresiasi &amp; Dokumentasi Kenangan OSIS
+            </h1>
+            <p class="mt-3 text-sm sm:text-base text-forest-700 leading-relaxed max-w-3xl">
+              <strong>A LETTER TO REMEMBER</strong> hadir bukan sekadar sebagai formulir evaluasi, melainkan wadah hangat bagi keluarga besar <strong>OSIS SMP Al-Chasanah (Tahun Pelajaran 2026/2027)</strong> untuk saling menguatkan, menyampaikan rasa terima kasih yang tulus, dan menyimpan jejak perjalanan bersama.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-3">
+              <div class="w-10 h-10 rounded-2xl bg-forest-100 text-forest-700 flex items-center justify-center">
+                <i data-lucide="user-check" class="w-5 h-5"></i>
+              </div>
+              <h2 class="font-serif text-xl font-bold text-forest-900">Mekanisme Anggota Reguler → Tim Inti</h2>
+              <p class="text-sm text-forest-700 leading-relaxed">
+                Setiap anggota reguler mengisi empat kategori refleksi untuk seluruh <strong>7 anggota Tim Inti</strong>. Kategori <strong>Apresiasi Positif</strong> dan <strong>Harapan di Semester 2</strong> bersifat wajib untuk ketujuh penerima, sedangkan <strong>Kesan dan Pesan</strong> serta <strong>Cerita yang Membekas</strong> bersifat opsional.
+              </p>
+            </div>
+
+            <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-3">
+              <div class="w-10 h-10 rounded-2xl bg-amberGold-100 text-amberGold-600 flex items-center justify-center">
+                <i data-lucide="layers" class="w-5 h-5"></i>
+              </div>
+              <h2 class="font-serif text-xl font-bold text-forest-900">Mekanisme Tim Inti → Anggota Reguler</h2>
+              <p class="text-sm text-forest-700 leading-relaxed">
+                Apresiasi Positif dan Harapan Semester 2 dirumuskan secara kolektif melalui diskusi Tim Inti dan dirangkum oleh Zein sebagai pernyataan resmi atas nama <strong>TIM INTI OSIS SMP AL-CHASANAH</strong>. Sementara itu, Kesan/Pesan dan Cerita yang Membekas ditulis secara pribadi oleh masing-masing anggota Tim Inti sesuai alokasi penerima.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-panel rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <h3 class="font-serif text-lg font-bold text-forest-900">Siap menuliskan apresiasi dan kenanganmu?</h3>
+              <p class="text-xs sm:text-sm text-forest-600 mt-1">Pilih identitas resmimu dan simpan draf kapan saja sebelum mengirim.</p>
+            </div>
+            <button type="button" onclick="navigateTo('pengisian')" class="btn-primary px-6 py-3 rounded-2xl text-sm font-bold shrink-0">
+              Mulai Pengisian Sekarang
+            </button>
+          </div>
+        </section>
+      `;
+    }
+
+    // 5.3 INFORMASI PROGRAM (Struktur Tim Inti, Alokasi, & Jadwal)
+    function renderInformasiProgram() {
+      const access = evaluateResultsAccess();
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <div class="glass-panel rounded-3xl p-6 sm:p-8">
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Informasi Program &amp; Struktur Organisasi</h1>
+            <p class="text-sm text-forest-600 mt-1.5">
+              Master data resmi OSIS SMP Al-Chasanah Tahun Pelajaran 2026/2027 (7 Tim Inti + 33 Anggota Reguler = 40 Anggota).
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="glass-card rounded-2xl p-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-forest-500">Status Formulir</p>
+                <p class="text-lg font-bold text-forest-900 mt-1">
+                  ${state.settings.submissionStatus === 'OPEN' ? 'Dibuka untuk Pengisian' : 'Ditutup Sementara'}
+                </p>
+              </div>
+              <div class="glass-card rounded-2xl p-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-forest-500">Jadwal Pembukaan Hasil</p>
+                <p class="text-sm font-bold text-forest-900 mt-1">${escapeHtml(access.formattedOpen)}</p>
+              </div>
+              <div class="glass-card rounded-2xl p-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-forest-500">Status Halaman Hasil</p>
+                <p class="text-lg font-bold ${access.isOpen ? 'text-forest-600' : 'text-amberGold-600'} mt-1">
+                  ${access.isOpen ? 'Terbuka' : 'Menunggu Jadwal'}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-panel rounded-3xl p-6 sm:p-8">
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-forest-900 mb-4">Daftar Tim Inti &amp; Pembagian Penerima Reguler</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${CORE_TEAM.map((ti) => {
+                const assigned = CORE_ALLOCATIONS[ti.id] || [];
+                return `
+                  <div class="glass-card rounded-2xl p-5 border border-forest-100">
+                    <div class="flex items-start justify-between gap-2">
+                      <div>
+                        <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-forest-100 text-forest-800">
+                          Peringkat #${ti.rank} • ${escapeHtml(ti.role)}
+                        </span>
+                        <h3 class="font-bold text-sm sm:text-base text-forest-900 mt-2">${escapeHtml(ti.name)}</h3>
+                        ${ti.nickname ? `<p class="text-xs text-amberGold-600 font-semibold">Nama panggilan: ${escapeHtml(ti.nickname)}</p>` : ''}
+                      </div>
+                      <span class="text-xs font-bold text-forest-700 bg-amberGold-100 px-2.5 py-1 rounded-xl shrink-0">
+                        ${assigned.length} Penerima
+                      </span>
+                    </div>
+                    <div class="mt-3 pt-3 border-t border-forest-100/80">
+                      <p class="text-[11px] font-semibold uppercase tracking-wider text-forest-500 mb-1.5">Alokasi Penerima Reguler:</p>
+                      <ul class="space-y-1 text-xs text-forest-700 list-disc list-inside">
+                        ${assigned.map((rName) => `<li>${escapeHtml(rName)}</li>`).join('')}
+                      </ul>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // 5.4 MULAI PENGISIAN (Identity Selection + Dynamic Form + Draft + Review + Submit)
+    let activeRecipientIndex = 0;
+    let formViewMode = 'EDIT'; // 'EDIT' | 'REVIEW' | 'SUCCESS'
+
+    function selectParticipantIdentity(memberId) {
+      state.selectedMemberId = memberId || null;
+      activeRecipientIndex = 0;
+      formViewMode = 'EDIT';
+      persistState();
+      renderApp();
+    }
+
+    function getDraft(senderId, recipientId) {
+      if (!state.drafts[senderId]) state.drafts[senderId] = {};
+      if (!state.drafts[senderId][recipientId]) {
+        // Pre-populate if already submitted
+        const existing = state.submissions.find(
+          (s) => s.senderId === senderId && s.recipientId === recipientId
+        );
+        state.drafts[senderId][recipientId] = existing
+          ? {
+              positive: existing.positive || '',
+              hope: existing.hope || '',
+              impression: existing.impression || '',
+              memory: existing.memory || '',
+            }
+          : {
+              positive: '',
+              hope: '',
+              impression: '',
+              memory: '',
+            };
+      }
+      return state.drafts[senderId][recipientId];
+    }
+
+    function captureCurrentEditorInputsToDraft(senderId, recipientId, isCoreMember) {
+      if (!senderId || !recipientId) return;
+      const draft = getDraft(senderId, recipientId);
+      if (!isCoreMember) {
+        const posEl = document.getElementById('field-positive');
+        const hopeEl = document.getElementById('field-hope');
+        if (posEl) draft.positive = posEl.value;
+        if (hopeEl) draft.hope = hopeEl.value;
+      }
+      const impEl = document.getElementById('field-impression');
+      const memEl = document.getElementById('field-memory');
+      if (impEl) draft.impression = impEl.value;
+      if (memEl) draft.memory = memEl.value;
+      persistState();
+    }
+
+    function isRecipientComplete(senderId, recipient, isCoreMember) {
+      const draft = getDraft(senderId, recipient.id);
+      const hasSubmitted = state.submissions.some(
+        (s) => s.senderId === senderId && s.recipientId === recipient.id
+      );
+      if (isCoreMember) {
+        // Untuk Tim Inti: kategori 1 & 2 kolektif via Tim Inti; kategori 3 & 4 pribadi.
+        // Dianggap terisi jika sudah tersubmit atau minimal ada kesan/pesan atau cerita yang diisi.
+        return hasSubmitted || draft.impression.trim().length > 0 || draft.memory.trim().length > 0;
+      } else {
+        // Untuk Anggota Reguler: Apresiasi Positif & Harapan Semester 2 WAJIB diisi.
+        return draft.positive.trim().length > 0 && draft.hope.trim().length > 0;
+      }
+    }
+
+    function saveDraftAction(senderId, recipientId, isCoreMember, silent = false) {
+      captureCurrentEditorInputsToDraft(senderId, recipientId, isCoreMember);
+      if (!silent) {
+        showToast('Draf jawaban berhasil disimpan.', 'success');
+      }
+      renderApp();
+    }
+
+    function selectRecipientCard(index, senderId, currentRecipientId, isCoreMember) {
+      captureCurrentEditorInputsToDraft(senderId, currentRecipientId, isCoreMember);
+      activeRecipientIndex = index;
+      formViewMode = 'EDIT';
+      renderApp();
+    }
+
+    function goNextRecipient(senderId, currentRecipientId, totalCount, isCoreMember) {
+      captureCurrentEditorInputsToDraft(senderId, currentRecipientId, isCoreMember);
+      if (activeRecipientIndex < totalCount - 1) {
+        activeRecipientIndex += 1;
+      } else {
+        activeRecipientIndex = 0;
+      }
+      formViewMode = 'EDIT';
+      renderApp();
+    }
+
+    function goBackFromForm(senderId, currentRecipientId, isCoreMember) {
+      // Pastikan jawaban yang belum disimpan tidak hilang
+      captureCurrentEditorInputsToDraft(senderId, currentRecipientId, isCoreMember);
+      if (formViewMode === 'REVIEW') {
+        formViewMode = 'EDIT';
+        renderApp();
+      } else {
+        state.selectedMemberId = null;
+        persistState();
+        renderApp();
+      }
+    }
+
+    function reviewAnswersAction(sender, recipients, isCoreMember) {
+      const currentRecipient = recipients[activeRecipientIndex];
+      captureCurrentEditorInputsToDraft(sender.id, currentRecipient.id, isCoreMember);
+
+      if (!isCoreMember) {
+        const incomplete = recipients.filter((r) => !isRecipientComplete(sender.id, r, false));
+        if (incomplete.length > 0) {
+          showToast(
+            `Masih ada ${incomplete.length} penerima yang Apresiasi Positif atau Harapan Semester 2-nya belum lengkap. Lengkapi semua penerima sebelum memeriksa jawaban akhir.`,
+            'warning'
+          );
+          const firstIncompleteIdx = recipients.findIndex((r) => !isRecipientComplete(sender.id, r, false));
+          if (firstIncompleteIdx >= 0) activeRecipientIndex = firstIncompleteIdx;
+          renderApp();
+          return;
+        }
+      }
+
+      formViewMode = 'REVIEW';
+      renderApp();
+    }
+
+    let isSubmittingGuard = false;
+
+    function finalSubmitMessages(sender, recipients, isCoreMember) {
+      if (isSubmittingGuard) return;
+      if (state.settings.submissionStatus !== 'OPEN') {
+        showToast('Pengisian formulir saat ini sedang ditutup oleh admin.', 'error');
+        return;
+      }
+
+      if (!isCoreMember) {
+        const incomplete = recipients.filter((r) => !isRecipientComplete(sender.id, r, false));
+        if (incomplete.length > 0) {
+          showToast('Tidak dapat mengirim: Apresiasi Positif dan Harapan Semester 2 wajib diisi untuk seluruh 7 anggota Tim Inti.', 'error');
+          formViewMode = 'EDIT';
+          renderApp();
+          return;
+        }
+      }
+
+      isSubmittingGuard = true;
+      const submitBtn = document.getElementById('finalSubmitBtn');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Menyimpan Pesan...</span>`;
+        lucide.createIcons();
+      }
+
+      setTimeout(() => {
+        try {
+          const nowIso = new Date().toISOString();
+          let savedCount = 0;
+
+          recipients.forEach((rec) => {
+            const d = getDraft(sender.id, rec.id);
+            const posText = isCoreMember
+              ? state.settings.collectiveCoreStatement.positiveAppreciation
+              : d.positive.trim();
+            const hopeText = isCoreMember
+              ? state.settings.collectiveCoreStatement.semester2Hope
+              : d.hope.trim();
+            const impText = d.impression.trim();
+            const memText = d.memory.trim();
+
+            // Skip empty personal entries for core team if nothing written
+            if (isCoreMember && !impText && !memText) return;
+
+            // Prevent duplicate records for the same sender->recipient pair by updating existing entry
+            const existingIdx = state.submissions.findIndex(
+              (item) => item.senderId === sender.id && item.recipientId === rec.id
+            );
+
+            const payload = {
+              id: existingIdx >= 0 ? state.submissions[existingIdx].id : `sub-${Date.now()}-${sender.id}-${rec.id}`,
+              senderId: sender.id,
+              recipientId: rec.id,
+              recipientName: rec.name,
+              categoryType: isCoreMember ? 'CORE_TO_REG' : 'REG_TO_CORE',
+              positive: posText,
+              hope: hopeText,
+              impression: impText,
+              memory: memText,
+              submittedAt: nowIso,
+              status: 'TERKIRIM',
+            };
+
+            if (existingIdx >= 0) {
+              state.submissions[existingIdx] = payload;
+            } else {
+              state.submissions.push(payload);
+            }
+            savedCount += 1;
+          });
+
+          persistState();
+          formViewMode = 'SUCCESS';
+          showToast('Terima kasih sudah menjadi bagian dari cerita ini. Pesanmu telah tersimpan.', 'success');
+          renderApp();
+        } catch (err) {
+          console.error('Gagal menyimpan kiriman:', err);
+          showToast('Terjadi kesalahan saat menyimpan pesan. Silakan coba kembali.', 'error');
+        } finally {
+          isSubmittingGuard = false;
+        }
+      }, 350);
+    }
+
+    function renderMulaiPengisian() {
+      if (state.settings.submissionStatus !== 'OPEN') {
+        return `
+          <section class="glass-panel rounded-3xl p-8 sm:p-12 text-center max-w-2xl mx-auto animate-fade-up">
+            <div class="w-14 h-14 rounded-2xl bg-amberGold-100 text-amberGold-600 flex items-center justify-center mx-auto mb-4">
+              <i data-lucide="calendar-x" class="w-7 h-7"></i>
+            </div>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Periode Pengisian Ditutup</h1>
+            <p class="text-sm sm:text-base text-forest-700 mt-3 leading-relaxed">
+              Saat ini penerimaan pengisian pesan <strong>A LETTER TO REMEMBER</strong> sedang ditutup oleh admin. Kamu tetap dapat memantau progres atau membuka halaman hasil sesuai jadwal.
+            </p>
+            <div class="mt-6 flex flex-wrap justify-center gap-3">
+              <button type="button" onclick="navigateTo('progres')" class="btn-primary px-5 py-2.5 rounded-xl text-sm font-semibold">
+                Lihat Progres Pengisian
+              </button>
+              <button type="button" onclick="navigateTo('hasil')" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-white/80 border border-forest-200 text-forest-800">
+                Ke Halaman Hasil
+              </button>
+            </div>
+          </section>
+        `;
+      }
+
+      const selectedMember = state.selectedMemberId ? memberById[state.selectedMemberId] : null;
+
+      // STEP 1: Identity Selection (Strict official name list, no free-text typing)
+      if (!selectedMember) {
+        return `
+          <section class="max-w-3xl mx-auto glass-panel rounded-3xl p-6 sm:p-10 animate-fade-up">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amberGold-600 mb-2">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span>Langkah 1 • Pemilihan Identitas Resmi</span>
+            </div>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">
+              Pilih Nama Lengkap Kamu
+            </h1>
+            <p class="text-sm text-forest-600 mt-2 leading-relaxed">
+              Untuk menjaga keakuratan data dan mencegah duplikasi identitas, silakan pilih nama lengkapmu dari daftar resmi anggota OSIS SMP Al-Chasanah (40 anggota). Formulir akan menyesuaikan kategori dan alokasi penerimamu secara otomatis.
+            </p>
+
+            <div class="mt-6 space-y-4">
+              <div>
+                <label for="identitySelect" class="block text-xs font-bold uppercase tracking-wider text-forest-700 mb-2">
+                  Daftar Nama Resmi Anggota OSIS (Tim Inti &amp; Reguler)
+                </label>
+                <select
+                  id="identitySelect"
+                  onchange="selectParticipantIdentity(this.value)"
+                  class="w-full px-4 py-3.5 rounded-2xl bg-white/90 border border-forest-200 focus:border-forest-600 focus:ring-2 focus:ring-forest-500/20 text-sm sm:text-base font-semibold text-forest-900 outline-none transition"
+                >
+                  <option value="">-- Pilih Nama Lengkap Anda --</option>
+                  <optgroup label="TIM INTI OSIS & MPK (7 Orang)">
+                    ${CORE_TEAM.map(
+                      (m) => `<option value="${m.id}">${escapeHtml(m.name)} — ${escapeHtml(m.role)}</option>`
+                    ).join('')}
+                  </optgroup>
+                  <optgroup label="ANGGOTA REGULER OSIS (33 Orang)">
+                    ${REGULAR_MEMBERS.map(
+                      (m) => `<option value="${m.id}">${escapeHtml(m.name)} (Anggota Reguler)</option>`
+                    ).join('')}
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="glass-card rounded-2xl p-4 border border-forest-100 text-xs sm:text-sm text-forest-700 flex items-start gap-3">
+                <i data-lucide="info" class="w-5 h-5 text-forest-600 shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="font-semibold text-forest-900">Privasi &amp; Ketepatan Formulir</p>
+                  <p class="mt-0.5">
+                    Setelah memilih nama, sistem hanya menampilkan penerima yang sesuai dengan kategori kamu dan menyembunyikan data milik anggota lain.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        `;
+      }
+
+      // STEP 2: Determine Recipient List based on Member Category
+      const isCoreMember = selectedMember.category === 'TIM_INTI';
+      const recipients = isCoreMember
+        ? (CORE_ALLOCATIONS[selectedMember.id] || []).map((rName) => memberByName[rName]).filter(Boolean)
+        : CORE_TEAM;
+
+      const completedCount = recipients.filter((r) => isRecipientComplete(selectedMember.id, r, isCoreMember)).length;
+      const totalCount = recipients.length;
+      const progressPct = totalCount > 0 ? Math.round((completedCount / totalCount) * 100) : 0;
+      const currentRecipient = recipients[activeRecipientIndex] || recipients[0];
+      const currentDraft = getDraft(selectedMember.id, currentRecipient.id);
+
+      // SUCCESS CONFIRMATION SCREEN
+      if (formViewMode === 'SUCCESS') {
+        return `
+          <section class="max-w-2xl mx-auto glass-panel rounded-3xl p-8 sm:p-12 text-center animate-fade-up">
+            <div class="w-16 h-16 rounded-3xl bg-forest-100 text-forest-700 flex items-center justify-center mx-auto mb-5 shadow-inner">
+              <i data-lucide="check-circle-2" class="w-9 h-9 text-forest-600"></i>
+            </div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amberGold-100 text-amberGold-600 mb-3">
+              Pesan Tersimpan
+            </span>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">
+              Terima kasih sudah menjadi bagian dari cerita ini. Pesanmu telah tersimpan.
+            </h1>
+            <p class="text-sm sm:text-base text-forest-700 mt-3 leading-relaxed">
+              Kiriman dari <strong class="text-forest-900">${escapeHtml(selectedMember.name)}</strong> telah tercatat dengan aman dan akan disiapkan untuk ditampilkan sesuai jadwal pembukaan hasil.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <button type="button" onclick="formViewMode='EDIT'; renderApp();" class="w-full sm:w-auto btn-primary px-6 py-3 rounded-2xl text-sm font-bold">
+                Kembali ke Formulir
+              </button>
+              <button type="button" onclick="selectParticipantIdentity(null)" class="w-full sm:w-auto px-6 py-3 rounded-2xl text-sm font-semibold bg-white/80 hover:bg-white border border-forest-200 text-forest-800">
+                Ganti Identitas Anggota
+              </button>
+            </div>
+          </section>
+        `;
+      }
+
+      // REVIEW / CONFIRMATION SCREEN BEFORE FINAL SUBMIT
+      if (formViewMode === 'REVIEW') {
+        return `
+          <section class="max-w-4xl mx-auto space-y-6 animate-fade-up">
+            <div class="glass-panel rounded-3xl p-6 sm:p-8">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-amberGold-600">
+                    Halaman Konfirmasi &amp; Periksa Jawaban
+                  </span>
+                  <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900 mt-1">
+                    Periksa Kembali Pesanmu
+                  </h1>
+                </div>
+                <span class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-forest-100 text-forest-800">
+                  Pengirim: ${escapeHtml(selectedMember.name)}
+                </span>
+              </div>
+              <p class="text-sm text-forest-600">
+                Pastikan seluruh apresiasi, harapan, kesan/pesan, dan cerita sudah tepat sebelum dikirim ke penyimpanan utama.
+              </p>
+
+              <div class="mt-6 space-y-4">
+                ${recipients.map((rec, idx) => {
+                  const d = getDraft(selectedMember.id, rec.id);
+                  const posVal = isCoreMember
+                    ? state.settings.collectiveCoreStatement.positiveAppreciation
+                    : d.positive;
+                  const hopeVal = isCoreMember
+                    ? state.settings.collectiveCoreStatement.semester2Hope
+                    : d.hope;
+
+                  return `
+                    <div class="glass-card rounded-2xl p-5 border border-forest-100 space-y-3">
+                      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-forest-100 pb-2.5">
+                        <div>
+                          <span class="text-xs font-bold text-forest-500">#${idx + 1}</span>
+                          <h3 class="font-bold text-sm sm:text-base text-forest-900 inline ml-1">${escapeHtml(rec.name)}</h3>
+                          ${rec.role !== 'ANGGOTA REGULER' ? `<span class="ml-2 text-xs font-semibold text-amberGold-600">(${escapeHtml(rec.role)})</span>` : ''}
+                        </div>
+                        <button type="button" onclick="activeRecipientIndex=${idx}; formViewMode='EDIT'; renderApp();" class="text-xs font-semibold text-forest-700 hover:text-forest-900 underline">
+                          Edit Penerima Ini
+                        </button>
+                      </div>
+
+                      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                        <div class="bg-forest-50/70 rounded-xl p-3">
+                          <p class="font-bold text-forest-800 text-xs mb-1">1. Apresiasi Positif ${isCoreMember ? '(Kolektif Tim Inti)' : '(Wajib)'}</p>
+                          <p class="text-forest-700 whitespace-pre-line">${escapeHtml(posVal || '-')}</p>
+                        </div>
+                        <div class="bg-amberGold-100/45 rounded-xl p-3">
+                          <p class="font-bold text-forest-800 text-xs mb-1">2. Harapan di Semester 2 ${isCoreMember ? '(Kolektif Tim Inti)' : '(Wajib)'}</p>
+                          <p class="text-forest-700 whitespace-pre-line">${escapeHtml(hopeVal || '-')}</p>
+                        </div>
+                        <div class="bg-white/70 rounded-xl p-3 border border-forest-100">
+                          <p class="font-bold text-forest-800 text-xs mb-1">3. Kesan dan Pesan (Opsional)</p>
+                          <p class="text-forest-700 whitespace-pre-line">${escapeHtml(d.impression || 'Tidak diisi')}</p>
+                        </div>
+                        <div class="bg-white/70 rounded-xl p-3 border border-forest-100">
+                          <p class="font-bold text-forest-800 text-xs mb-1">4. Cerita yang Membekas (Opsional)</p>
+                          <p class="text-forest-700 whitespace-pre-line">${escapeHtml(d.memory || 'Tidak diisi')}</p>
+                        </div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-forest-100 flex flex-wrap items-center justify-between gap-3">
+                <button
+                  type="button"
+                  onclick="formViewMode='EDIT'; renderApp();"
+                  class="px-5 py-3 rounded-2xl text-sm font-semibold bg-white/80 hover:bg-white border border-forest-200 text-forest-800 flex items-center gap-2"
+                >
+                  <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                  <span>KEMBALI</span>
+                </button>
+
+                <button
+                  id="finalSubmitBtn"
+                  type="button"
+                  onclick='finalSubmitMessages(${JSON.stringify(selectedMember)}, ${JSON.stringify(recipients)}, ${isCoreMember})'
+                  class="btn-gold px-7 py-3.5 rounded-2xl text-sm font-bold flex items-center gap-2"
+                >
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>KIRIM PESAN</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        `;
+      }
+
+      // MAIN FORM VIEW
+      const assignedCoreOwner = !isCoreMember ? null : getAssignedCoreOwnerForRegular(currentRecipient.name);
+
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <!-- Selected Identity Header Card -->
+          <div class="glass-panel rounded-3xl p-5 sm:p-7 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-bold ${
+                  isCoreMember ? 'bg-amberGold-100 text-amberGold-600' : 'bg-forest-100 text-forest-800'
+                }">
+                  ${isCoreMember ? 'KATEGORI: TIM INTI' : 'KATEGORI: ANGGOTA REGULER'}
+                </span>
+                ${
+                  isCoreMember && selectedMember.role
+                    ? `<span class="px-3 py-1 rounded-full text-xs font-bold bg-forest-800 text-cream-50">JABATAN: ${escapeHtml(selectedMember.role)}</span>`
+                    : ''
+                }
+                ${
+                  selectedMember.nickname
+                    ? `<span class="text-xs font-semibold text-forest-600">(Panggilan: ${escapeHtml(selectedMember.nickname)})</span>`
+                    : ''
+                }
+              </div>
+              <h1 class="font-serif text-xl sm:text-2xl font-bold text-forest-900 mt-2 truncate">
+                ${escapeHtml(selectedMember.name)}
+              </h1>
+              <p class="text-xs sm:text-sm text-forest-600 mt-0.5">
+                ${
+                  isCoreMember
+                    ? `Menulis kesan/pesan & cerita pribadi untuk ${totalCount} anggota reguler yang dialokasikan kepadamu.`
+                    : `Wajib mengisi Apresiasi Positif & Harapan Semester 2 untuk seluruh ${totalCount} anggota Tim Inti.`
+                }
+              </p>
+            </div>
+
+            <!-- Progress Indicator -->
+            <div class="glass-card rounded-2xl p-4 lg:w-72 shrink-0">
+              <div class="flex items-center justify-between text-xs font-bold mb-1.5">
+                <span class="text-forest-700">Progres Penerima</span>
+                <span class="text-forest-900">${completedCount}/${totalCount} Penerima Selesai</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-forest-100 overflow-hidden">
+                <div class="h-full rounded-full bg-gradient-to-r from-forest-600 to-amberGold-400 transition-all duration-300" style="width: ${progressPct}%"></div>
+              </div>
+              <button
+                type="button"
+                onclick="goBackFromForm('${selectedMember.id}', '${currentRecipient.id}', ${isCoreMember})"
+                class="mt-3 w-full text-center text-xs font-semibold text-forest-700 hover:text-forest-900 underline"
+              >
+                Ganti Nama Pengirim
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Recipient Cards List (Left Column) -->
+            <div class="lg:col-span-4 glass-panel rounded-3xl p-4 sm:p-5 space-y-2.5">
+              <div class="px-1 pb-2 border-b border-forest-100 flex items-center justify-between">
+                <h2 class="font-serif font-bold text-base text-forest-900">
+                  Daftar Penerima (${totalCount})
+                </h2>
+                <span class="text-[11px] text-forest-500 font-medium">Klik untuk memilih</span>
+              </div>
+
+              <div class="space-y-2 max-h-[460px] overflow-y-auto pr-1">
+                ${recipients.map((rec, idx) => {
+                  const done = isRecipientComplete(selectedMember.id, rec, isCoreMember);
+                  const isActive = idx === activeRecipientIndex;
+                  return `
+                    <button
+                      type="button"
+                      onclick="selectRecipientCard(${idx}, '${selectedMember.id}', '${currentRecipient.id}', ${isCoreMember})"
+                      class="w-full text-left p-3.5 rounded-2xl border transition flex items-start justify-between gap-2.5 ${
+                        isActive
+                          ? 'bg-forest-800 text-cream-50 border-forest-800 shadow-md'
+                          : 'bg-white/75 hover:bg-white text-forest-900 border-forest-100'
+                      }"
+                    >
+                      <div class="min-w-0">
+                        <div class="flex items-center gap-1.5">
+                          <span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${
+                            isActive ? 'bg-amberGold-400 text-forest-950' : 'bg-forest-100 text-forest-700'
+                          }">
+                            #${idx + 1}
+                          </span>
+                          ${
+                            rec.role && rec.role !== 'ANGGOTA REGULER'
+                              ? `<span class="text-[10px] font-bold uppercase tracking-wider ${
+                                  isActive ? 'text-amberGold-300' : 'text-amberGold-600'
+                                } truncate">${escapeHtml(rec.role)}</span>`
+                              : `<span class="text-[10px] font-semibold ${
+                                  isActive ? 'text-cream-200' : 'text-forest-500'
+                                }">Anggota Reguler</span>`
+                          }
+                        </div>
+                        <p class="font-bold text-xs sm:text-sm mt-1.5 leading-snug break-words">
+                          ${escapeHtml(rec.name)}
+                        </p>
+                      </div>
+
+                      <span class="shrink-0 mt-1 inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-bold ${
+                        done
+                          ? isActive
+                            ? 'bg-forest-600 text-cream-50'
+                            : 'bg-forest-100 text-forest-700'
+                          : isActive
+                          ? 'bg-white/15 text-amberGold-200'
+                          : 'bg-amberGold-100/80 text-amberGold-600'
+                      }">
+                        <i data-lucide="${done ? 'check-circle-2' : 'clock'}" class="w-3.5 h-3.5"></i>
+                        <span>${done ? 'Terisi' : 'Belum'}</span>
+                      </span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <!-- Message Editor Panel (Right Column) -->
+            <div class="lg:col-span-8 glass-panel rounded-3xl p-5 sm:p-8 space-y-6">
+              <div class="border-b border-forest-100 pb-4 flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-forest-500">
+                    Penerima ${activeRecipientIndex + 1} dari ${totalCount}
+                  </span>
+                  <h2 class="font-serif text-xl sm:text-2xl font-bold text-forest-900 mt-0.5">
+                    ${escapeHtml(currentRecipient.name)}
+                  </h2>
+                  ${
+                    currentRecipient.role && currentRecipient.role !== 'ANGGOTA REGULER'
+                      ? `<p class="text-xs sm:text-sm font-semibold text-amberGold-600">${escapeHtml(currentRecipient.role)}</p>`
+                      : ''
+                  }
+                </div>
+                <span class="px-3 py-1 rounded-xl text-xs font-bold ${
+                  isRecipientComplete(selectedMember.id, currentRecipient, isCoreMember)
+                    ? 'bg-forest-100 text-forest-800'
+                    : 'bg-amberGold-100 text-amberGold-600'
+                }">
+                  ${isRecipientComplete(selectedMember.id, currentRecipient, isCoreMember) ? 'Status: Sudah Diisi' : 'Status: Belum Lengkap'}
+                </span>
+              </div>
+
+              ${
+                isCoreMember
+                  ? `
+                    <!-- Collective Statement Notice for Core Team (Categories 1 & 2) -->
+                    <div class="rounded-2xl p-4 sm:p-5 bg-forest-50/90 border border-forest-200/80 space-y-3">
+                      <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest-800">
+                        <i data-lucide="users-round" class="w-4 h-4 text-forest-600"></i>
+                        <span>Kategori 1 &amp; 2 — Pernyataan Kolektif Resmi Tim Inti</span>
+                      </div>
+                      <p class="text-xs text-forest-700 leading-relaxed">
+                        Apresiasi Positif dan Harapan Semester 2 dikumpulkan secara kolektif melalui diskusi Tim Inti dan dirangkum oleh Zein atas nama <strong>TIM INTI OSIS SMP AL-CHASANAH</strong> (bukan pendapat pribadi satu anggota).
+                      </p>
+                      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                        <div class="bg-white/80 rounded-xl p-3 border border-forest-100">
+                          <p class="font-bold text-forest-900 mb-1">Apresiasi Positif Kolektif</p>
+                          <p class="text-forest-700 leading-relaxed">${escapeHtml(state.settings.collectiveCoreStatement.positiveAppreciation)}</p>
+                        </div>
+                        <div class="bg-white/80 rounded-xl p-3 border border-forest-100">
+                          <p class="font-bold text-forest-900 mb-1">Harapan di Semester 2 Kolektif</p>
+                          <p class="text-forest-700 leading-relaxed">${escapeHtml(state.settings.collectiveCoreStatement.semester2Hope)}</p>
+                        </div>
+                      </div>
+                    </div>
+                  `
+                  : `
+                    <!-- Category 1: Apresiasi Positif (Wajib) -->
+                    <div class="space-y-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <label for="field-positive" class="text-sm font-bold text-forest-900 flex items-center gap-2">
+                          <span class="w-6 h-6 rounded-lg bg-forest-100 text-forest-700 text-xs flex items-center justify-center font-bold">1</span>
+                          <span>Apresiasi Positif</span>
+                        </label>
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-red-100 text-red-700">Wajib Diisi</span>
+                      </div>
+                      <p class="text-xs text-forest-600">
+                        Hal positif yang dilihat dari seseorang, seperti sifat, karakter, kontribusi, sikap, kemampuan, atau hal baik lainnya.
+                      </p>
+                      <textarea
+                        id="field-positive"
+                        rows="4"
+                        placeholder="Apa hal positif dari orang ini yang paling kamu hargai?"
+                        class="w-full px-4 py-3 rounded-2xl bg-white/85 border border-forest-200 focus:border-forest-600 focus:ring-2 focus:ring-forest-500/20 text-sm text-forest-900 outline-none transition resize-y"
+                      >${escapeHtml(currentDraft.positive)}</textarea>
+                    </div>
+
+                    <!-- Category 2: Harapan di Semester 2 (Wajib) -->
+                    <div class="space-y-2">
+                      <div class="flex items-center justify-between gap-2">
+                        <label for="field-hope" class="text-sm font-bold text-forest-900 flex items-center gap-2">
+                          <span class="w-6 h-6 rounded-lg bg-amberGold-100 text-amberGold-600 text-xs flex items-center justify-center font-bold">2</span>
+                          <span>Harapan di Semester 2</span>
+                        </label>
+                        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-red-100 text-red-700">Wajib Diisi</span>
+                      </div>
+                      <p class="text-xs text-forest-600">
+                        Harapan untuk perkembangan pribadi orang tersebut maupun perkembangan OSIS ke depannya.
+                      </p>
+                      <textarea
+                        id="field-hope"
+                        rows="4"
+                        placeholder="Apa harapanmu untuk orang ini dan OSIS di semester 2?"
+                        class="w-full px-4 py-3 rounded-2xl bg-white/85 border border-forest-200 focus:border-forest-600 focus:ring-2 focus:ring-forest-500/20 text-sm text-forest-900 outline-none transition resize-y"
+                      >${escapeHtml(currentDraft.hope)}</textarea>
+                    </div>
+                  `
+              }
+
+              <!-- Category 3: Kesan dan Pesan (Opsional) -->
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <label for="field-impression" class="text-sm font-bold text-forest-900 flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-lg bg-forest-100 text-forest-700 text-xs flex items-center justify-center font-bold">${isCoreMember ? '1' : '3'}</span>
+                    <span>Kesan dan Pesan</span>
+                  </label>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-cream-200 text-forest-700">Opsional</span>
+                </div>
+                <p class="text-xs text-forest-600">
+                  Kesan pribadi, pesan, saran, kritik membangun, atau hal-hal yang ingin disampaikan secara baik.
+                </p>
+                <textarea
+                  id="field-impression"
+                  rows="3"
+                  placeholder="Ada sesuatu yang ingin kamu sampaikan kepadanya?"
+                  class="w-full px-4 py-3 rounded-2xl bg-white/85 border border-forest-200 focus:border-forest-600 focus:ring-2 focus:ring-forest-500/20 text-sm text-forest-900 outline-none transition resize-y"
+                >${escapeHtml(currentDraft.impression)}</textarea>
+              </div>
+
+              <!-- Category 4: Cerita yang Membekas (Opsional) -->
+              <div class="space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <label for="field-memory" class="text-sm font-bold text-forest-900 flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-lg bg-amberGold-100 text-amberGold-600 text-xs flex items-center justify-center font-bold">${isCoreMember ? '2' : '4'}</span>
+                    <span>Cerita yang Membekas</span>
+                  </label>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-cream-200 text-forest-700">Opsional</span>
+                </div>
+                <p class="text-xs text-forest-600">
+                  Pengalaman sederhana, momen lucu, menyenangkan, berkesan, atau kenangan bersama seseorang.
+                </p>
+                <textarea
+                  id="field-memory"
+                  rows="4"
+                  placeholder="Adakah momen bersamanya yang masih kamu ingat sampai sekarang?"
+                  class="w-full px-4 py-3 rounded-2xl bg-white/85 border border-forest-200 focus:border-forest-600 focus:ring-2 focus:ring-forest-500/20 text-sm text-forest-900 outline-none transition resize-y"
+                >${escapeHtml(currentDraft.memory)}</textarea>
+              </div>
+
+              <!-- Mandatory Action Buttons: SIMPAN DRAF, LANJUTKAN, KEMBALI, PERIKSA JAWABAN, KIRIM PESAN -->
+              <div class="pt-5 border-t border-forest-100 flex flex-wrap items-center justify-between gap-2.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onclick="goBackFromForm('${selectedMember.id}', '${currentRecipient.id}', ${isCoreMember})"
+                    class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/85 hover:bg-white border border-forest-200 text-forest-800 flex items-center gap-1.5 transition"
+                  >
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span>KEMBALI</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick="saveDraftAction('${selectedMember.id}', '${currentRecipient.id}', ${isCoreMember})"
+                    class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-forest-50 hover:bg-forest-100 border border-forest-200 text-forest-800 flex items-center gap-1.5 transition"
+                  >
+                    <i data-lucide="save" class="w-4 h-4"></i>
+                    <span>SIMPAN DRAF</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onclick="goNextRecipient('${selectedMember.id}', '${currentRecipient.id}', ${totalCount}, ${isCoreMember})"
+                    class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/85 hover:bg-amberGold-100/70 border border-forest-200 text-forest-800 flex items-center gap-1.5 transition"
+                  >
+                    <span>LANJUTKAN</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto justify-end">
+                  <button
+                    type="button"
+                    onclick='reviewAnswersAction(${JSON.stringify(selectedMember)}, ${JSON.stringify(recipients)}, ${isCoreMember})'
+                    class="flex-1 sm:flex-initial btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5"
+                  >
+                    <i data-lucide="file-check" class="w-4 h-4 text-amberGold-300"></i>
+                    <span>PERIKSA JAWABAN</span>
+                  </button>
+
+                  <button
+                    id="directSubmitBtn"
+                    type="button"
+                    onclick='captureCurrentEditorInputsToDraft("${selectedMember.id}", "${currentRecipient.id}", ${isCoreMember}); reviewAnswersAction(${JSON.stringify(selectedMember)}, ${JSON.stringify(recipients)}, ${isCoreMember});'
+                    class="flex-1 sm:flex-initial btn-gold px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5"
+                  >
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span>KIRIM PESAN</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // 5.5 PROGRES PENGISIAN
+    function renderProgresPengisian() {
+      const memberStats = ALL_MEMBERS.map((m) => {
+        const isCore = m.category === 'TIM_INTI';
+        const expected = isCore ? (CORE_ALLOCATIONS[m.id] || []).length : CORE_TEAM.length;
+        const doneCount = state.submissions.filter((s) => s.senderId === m.id).length;
+        const complete = doneCount >= expected && expected > 0;
+        return { member: m, isCore, expected, doneCount, complete };
+      });
+
+      const completedMembers = memberStats.filter((x) => x.complete).length;
+      const pct = Math.round((completedMembers / ALL_MEMBERS.length) * 100);
+
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <div class="glass-panel rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Progres Pengisian Anggota</h1>
+                <p class="text-sm text-forest-600 mt-1">
+                  Pantau status kelengkapan pengisian dari 40 anggota OSIS SMP Al-Chasanah.
+                </p>
+              </div>
+              <div class="glass-card rounded-2xl px-5 py-3 text-right">
+                <p class="text-xs font-bold text-forest-500 uppercase">Anggota Selesai</p>
+                <p class="text-2xl font-bold text-forest-900">${completedMembers} / ${ALL_MEMBERS.length} <span class="text-sm text-amberGold-600">(${pct}%)</span></p>
+              </div>
+            </div>
+
+            <div class="mt-5 w-full h-3 rounded-full bg-forest-100 overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r from-forest-600 to-amberGold-400 transition-all duration-500" style="width: ${pct}%"></div>
+            </div>
+          </div>
+
+          <div class="glass-panel rounded-3xl p-6 sm:p-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              ${memberStats.map(({ member, isCore, expected, doneCount, complete }) => `
+                <div class="glass-card rounded-2xl p-4 border border-forest-100 flex items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <p class="font-bold text-xs sm:text-sm text-forest-900 truncate">${escapeHtml(member.name)}</p>
+                    <p class="text-[11px] text-forest-600 mt-0.5">
+                      ${isCore ? `Tim Inti • ${escapeHtml(member.role)}` : 'Anggota Reguler'} (${doneCount}/${expected} penerima)
+                    </p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0 ${
+                    complete ? 'bg-forest-100 text-forest-800' : 'bg-amberGold-100 text-amberGold-600'
+                  }">
+                    ${complete ? 'Selesai' : 'Proses'}
+                  </span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // 5.6 HALAMAN LIHAT HASIL — MEMBER VIEW ("A LETTER TO REMEMBER — THE COLLECTION")
+    let selectedResultViewerId = null;
+
+    function renderLihatHasil() {
+      const access = evaluateResultsAccess();
+
+      if (!access.isOpen) {
+        return `
+          <section class="max-w-3xl mx-auto glass-panel rounded-3xl p-8 sm:p-12 text-center border border-white/90 animate-fade-up">
+            <div class="w-16 h-16 rounded-3xl bg-amberGold-100 text-amberGold-600 flex items-center justify-center mx-auto mb-5">
+              <i data-lucide="hourglass" class="w-8 h-8"></i>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-widest text-forest-500 mb-2">
+              A LETTER TO REMEMBER — THE COLLECTION
+            </p>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">
+              Kumpulan Pesan Belum Dibuka
+            </h1>
+            <p class="mt-4 font-serif italic text-base sm:text-lg text-forest-800 leading-relaxed max-w-xl mx-auto">
+              "Ada beberapa hal baik yang sedang disiapkan untukmu. Kumpulan pesan ini akan segera dibuka. Sampai waktunya tiba."
+            </p>
+
+            <div class="mt-6 inline-flex flex-col sm:flex-row items-center gap-2 px-4 py-3 rounded-2xl bg-forest-50/90 border border-forest-200/80 text-xs sm:text-sm text-forest-800">
+              <i data-lucide="clock" class="w-4 h-4 text-forest-600 shrink-0"></i>
+              <span>Jadwal Pembukaan (Asia/Jakarta): <strong>${escapeHtml(access.formattedOpen)}</strong></span>
+            </div>
+          </section>
+        `;
+      }
+
+      // Access is OPEN: member selects their own identity to read messages addressed to them
+      const viewer = selectedResultViewerId ? memberById[selectedResultViewerId] : null;
+      const receivedMessages = viewer
+        ? state.submissions.filter((s) => s.recipientId === viewer.id)
+        : [];
+
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <div class="glass-panel rounded-3xl p-6 sm:p-10 text-center border border-white/90">
+            <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-amberGold-100 text-amberGold-600 mb-2">
+              Zona Waktu: Asia/Jakarta • Koleksi Terbuka
+            </span>
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-forest-900">
+              A LETTER TO REMEMBER — THE COLLECTION
+            </h1>
+            <p class="text-sm text-forest-600 mt-2 max-w-2xl mx-auto">
+              Pilih namamu untuk membaca apresiasi, harapan, kesan/pesan, dan cerita yang ditujukan khusus untukmu.
+            </p>
+
+            <div class="mt-6 max-w-md mx-auto">
+              <label for="resultViewerSelect" class="sr-only">Pilih Nama Anggota</label>
+              <select
+                id="resultViewerSelect"
+                onchange="selectedResultViewerId = this.value || null; renderApp();"
+                class="w-full px-4 py-3 rounded-2xl bg-white/90 border border-forest-200 focus:border-forest-600 text-sm font-semibold text-forest-900 outline-none"
+              >
+                <option value="">-- Pilih Nama Lengkapmu untuk Membuka Koleksi --</option>
+                <optgroup label="TIM INTI OSIS & MPK">
+                  ${CORE_TEAM.map(
+                    (m) => `<option value="${m.id}" ${selectedResultViewerId === m.id ? 'selected' : ''}>${escapeHtml(m.name)} — ${escapeHtml(m.role)}</option>`
+                  ).join('')}
+                </optgroup>
+                <optgroup label="ANGGOTA REGULER">
+                  ${REGULAR_MEMBERS.map(
+                    (m) => `<option value="${m.id}" ${selectedResultViewerId === m.id ? 'selected' : ''}>${escapeHtml(m.name)}</option>`
+                  ).join('')}
+                </optgroup>
+              </select>
+            </div>
+          </div>
+
+          ${
+            viewer
+              ? `
+                <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/90">
+                  <div class="border-b border-forest-100 pb-4 mb-6 flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                      <p class="text-xs font-bold uppercase tracking-wider text-forest-500">Penerima Koleksi</p>
+                      <h2 class="font-serif text-2xl font-bold text-forest-900 mt-0.5">${escapeHtml(viewer.name)}</h2>
+                      ${viewer.role && viewer.role !== 'ANGGOTA REGULER' ? `<p class="text-sm font-semibold text-amberGold-600">${escapeHtml(viewer.role)}</p>` : ''}
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-forest-100 text-forest-800">
+                      ${receivedMessages.length} Pesan Diterima
+                    </span>
+                  </div>
+
+                  ${
+                    receivedMessages.length === 0
+                      ? `
+                        <div class="text-center py-10 text-sm text-forest-600">
+                          Belum ada pesan yang tercatat untuk profil ini.
+                        </div>
+                      `
+                      : `
+                        <div class="space-y-6">
+                          ${receivedMessages.map((msg, i) => {
+                            const isCollective = msg.categoryType === 'CORE_TO_REG';
+                            const senderLabel = isCollective
+                              ? 'TIM INTI OSIS SMP AL-CHASANAH'
+                              : (memberById[msg.senderId]?.name || 'Anggota OSIS');
+
+                            return `
+                              <article class="glass-card rounded-3xl p-5 sm:p-7 border border-white/90 space-y-4">
+                                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-forest-100 pb-3">
+                                  <div>
+                                    <span class="text-xs font-bold text-amberGold-600">Surat #${i + 1}</span>
+                                    <h3 class="font-bold text-base text-forest-900">
+                                      Dari: ${escapeHtml(senderLabel)}
+                                    </h3>
+                                  </div>
+                                  <span class="text-xs text-forest-500">
+                                    ${new Date(msg.submittedAt).toLocaleDateString('id-ID', { dateStyle: 'medium' })}
+                                  </span>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                  <!-- Visual Identity 1: Apresiasi Positif (Forest Green) -->
+                                  <div class="rounded-2xl p-4 bg-forest-50/90 border border-forest-200/70">
+                                    <p class="text-xs font-bold uppercase tracking-wider text-forest-700 mb-1.5 flex items-center gap-1.5">
+                                      <i data-lucide="heart" class="w-3.5 h-3.5 text-forest-600"></i>
+                                      <span>Apresiasi Positif</span>
+                                    </p>
+                                    <p class="text-sm text-forest-900 leading-relaxed whitespace-pre-line">${escapeHtml(msg.positive || '-')}</p>
+                                  </div>
+
+                                  <!-- Visual Identity 2: Harapan Semester 2 (Amber Gold) -->
+                                  <div class="rounded-2xl p-4 bg-amberGold-100/55 border border-amberGold-300/60">
+                                    <p class="text-xs font-bold uppercase tracking-wider text-amberGold-600 mb-1.5 flex items-center gap-1.5">
+                                      <i data-lucide="sunrise" class="w-3.5 h-3.5 text-amberGold-600"></i>
+                                      <span>Harapan di Semester 2</span>
+                                    </p>
+                                    <p class="text-sm text-forest-900 leading-relaxed whitespace-pre-line">${escapeHtml(msg.hope || '-')}</p>
+                                  </div>
+
+                                  <!-- Visual Identity 3: Kesan dan Pesan (Soft Cream/Emerald) -->
+                                  <div class="rounded-2xl p-4 bg-white/80 border border-forest-100">
+                                    <p class="text-xs font-bold uppercase tracking-wider text-forest-700 mb-1.5 flex items-center gap-1.5">
+                                      <i data-lucide="message-circle-heart" class="w-3.5 h-3.5 text-forest-600"></i>
+                                      <span>Kesan dan Pesan</span>
+                                    </p>
+                                    <p class="text-sm text-forest-800 leading-relaxed whitespace-pre-line">${escapeHtml(msg.impression || '—')}</p>
+                                  </div>
+
+                                  <!-- Visual Identity 4: Cerita yang Membekas (Warm Gold/Cream) -->
+                                  <div class="rounded-2xl p-4 bg-cream-100/90 border border-amberGold-200/70">
+                                    <p class="text-xs font-bold uppercase tracking-wider text-amberGold-600 mb-1.5 flex items-center gap-1.5">
+                                      <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amberGold-600"></i>
+                                      <span>Cerita yang Membekas</span>
+                                    </p>
+                                    <p class="text-sm text-forest-800 leading-relaxed whitespace-pre-line">${escapeHtml(msg.memory || '—')}</p>
+                                  </div>
+                                </div>
+                              </article>
+                            `;
+                          }).join('')}
+                        </div>
+                      `
+                  }
+
+                  <div class="mt-8 pt-6 border-t border-forest-100 text-center">
+                    <p class="font-serif italic text-base sm:text-lg text-forest-800">
+                      "Some words may be simple, but the memories they leave can last a lifetime."
+                    </p>
+                  </div>
+                </div>
+              `
+              : ''
+          }
+        </section>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 6. ADMIN / DEVELOPER WEBSITE VIEWS ("A LETTER TO REMEMBER — ADMIN PANEL")
+     * =========================================================================
+     */
+    async function handleAdminLoginSubmit(event) {
+      event.preventDefault();
+      const inputEl = document.getElementById('adminAccessCodeInput');
+      const code = (inputEl?.value || '').trim();
+      const now = Date.now();
+
+      if (state.adminAuth.lockedUntil && now < state.adminAuth.lockedUntil) {
+        const remainingSec = Math.ceil((state.adminAuth.lockedUntil - now) / 1000);
+        showToast(`Terlalu banyak percobaan masuk. Coba lagi dalam ${remainingSec} detik.`, 'error');
+        return;
+      }
+
+      if (!code) {
+        showToast('Masukkan kode akses admin terlebih dahulu.', 'warning');
+        return;
+      }
+
+      const digest = await sha256Hex(code);
+      if (digest === ADMIN_CODE_SHA256) {
+        state.adminAuth.authenticated = true;
+        state.adminAuth.sessionToken = `sess-${crypto.randomUUID ? crypto.randomUUID() : Date.now()}`;
+        state.adminAuth.loginAttempts = 0;
+        state.adminAuth.lockedUntil = null;
+        state.route = 'admin-dashboard';
+        persistState();
+        showToast('Autentikasi admin berhasil. Selamat datang di Admin Panel.', 'success');
+        renderApp();
+      } else {
+        state.adminAuth.loginAttempts += 1;
+        if (state.adminAuth.loginAttempts >= 5) {
+          state.adminAuth.lockedUntil = now + 60 * 1000; // Lock 60s after 5 failed attempts
+          state.adminAuth.loginAttempts = 0;
+          showToast('Batas percobaan tercapai. Akses login dikunci sementara selama 60 detik.', 'error');
+        } else {
+          const left = 5 - state.adminAuth.loginAttempts;
+          showToast(`Kode akses tidak valid. Sisa percobaan: ${left}.`, 'error');
+        }
+        if (inputEl) inputEl.value = '';
+        persistState();
+        renderApp();
+      }
+    }
+
+    function logoutAdmin() {
+      state.adminAuth.authenticated = false;
+      state.adminAuth.sessionToken = null;
+      state.area = 'participant';
+      state.route = 'beranda';
+      persistState();
+      showToast('Anda telah keluar dari sesi Admin Panel.', 'info');
+      renderApp();
+    }
+
+    function renderAdminLogin() {
+      const isLocked = state.adminAuth.lockedUntil && Date.now() < state.adminAuth.lockedUntil;
+      return `
+        <section class="max-w-md mx-auto glass-panel rounded-3xl p-7 sm:p-9 border border-white/90 animate-fade-up">
+          <div class="w-12 h-12 rounded-2xl bg-forest-800 text-amberGold-300 flex items-center justify-center mb-4">
+            <i data-lucide="shield-lock" class="w-6 h-6"></i>
+          </div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amberGold-600">
+            Area Khusus Developer &amp; Admin
+          </span>
+          <h1 class="font-serif text-2xl font-bold text-forest-900 mt-1">
+            Login Admin
+          </h1>
+          <p class="text-xs sm:text-sm text-forest-600 mt-1.5 leading-relaxed">
+            Masuk menggunakan kode akses resmi pengelola program <strong>A LETTER TO REMEMBER</strong>.
+          </p>
+
+          <form onsubmit="handleAdminLoginSubmit(event)" class="mt-6 space-y-4">
+            <div>
+              <label for="adminAccessCodeInput" class="block text-xs font-bold uppercase tracking-wider text-forest-700 mb-1.5">
+                Kode Akses Admin
+              </label>
+              <input
+                id="adminAccessCodeInput"
+                type="password"
+                autocomplete="off"
+                ${isLocked ? 'disabled' : ''}
+                placeholder="Masukkan kode akses"
+                class="w-full px-4 py-3 rounded-2xl bg-white/90 border border-forest-200 focus:border-forest-700 focus:ring-2 focus:ring-forest-500/20 text-sm text-forest-900 outline-none"
+              />
+            </div>
+
+            <button
+              type="submit"
+              ${isLocked ? 'disabled' : ''}
+              class="w-full btn-primary py-3 rounded-2xl text-sm font-bold flex items-center justify-center gap-2 disabled:opacity-50"
+            >
+              <i data-lucide="log-in" class="w-4 h-4 text-amberGold-300"></i>
+              <span>${isLocked ? 'Terkunci Sementara' : 'Masuk ke Dashboard'}</span>
+            </button>
+          </form>
+
+          <div class="mt-6 pt-4 border-t border-forest-100 text-[11px] text-forest-500 leading-relaxed">
+            Sesi diawasi dengan pembatasan percobaan masuk dan tidak disimpan dalam penyimpanan lokal browser.
+          </div>
+        </section>
+      `;
+    }
+
+    function computeAdminMetrics() {
+      const totalMembers = ALL_MEMBERS.length; // 40
+      const totalCore = CORE_TEAM.length; // 7
+      const totalRegular = REGULAR_MEMBERS.length; // 33
+      const totalSubmissions = state.submissions.length;
+
+      let completedMembersCount = 0;
+      ALL_MEMBERS.forEach((m) => {
+        const expected = m.category === 'TIM_INTI' ? (CORE_ALLOCATIONS[m.id] || []).length : CORE_TEAM.length;
+        const count = state.submissions.filter((s) => s.senderId === m.id).length;
+        if (count >= expected && expected > 0) completedMembersCount += 1;
+      });
+
+      const incompleteMembersCount = totalMembers - completedMembersCount;
+      const overallPercentage = Math.round((completedMembersCount / totalMembers) * 100);
+
+      return {
+        totalMembers,
+        totalCore,
+        totalRegular,
+        totalSubmissions,
+        completedMembersCount,
+        incompleteMembersCount,
+        overallPercentage,
+      };
+    }
+
+    function renderAdminDashboard() {
+      const m = computeAdminMetrics();
+      const regToCoreCount = state.submissions.filter((s) => s.categoryType === 'REG_TO_CORE').length;
+      const coreToRegCount = state.submissions.filter((s) => s.categoryType === 'CORE_TO_REG').length;
+
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <div class="glass-panel rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amberGold-600">
+                Developer &amp; Management Dashboard
+              </span>
+              <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900 mt-1">
+                A LETTER TO REMEMBER — ADMIN PANEL
+              </h1>
+              <p class="text-xs sm:text-sm text-forest-600 mt-1">
+                Dikelola oleh: <strong>${escapeHtml(state.adminAuth.adminName)}</strong> • Zona Waktu: Asia/Jakarta
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="exportSubmissionsCsv()" class="btn-primary px-4 py-2.5 rounded-xl text-xs font-bold flex items-center gap-1.5">
+                <i data-lucide="download" class="w-4 h-4 text-amberGold-300"></i>
+                <span>Unduh CSV</span>
+              </button>
+              <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-white/85 hover:bg-white border border-forest-200 text-forest-800 flex items-center gap-1.5">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                <span>Cetak / PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 6 Required Statistics Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase text-forest-500">Total Anggota</p>
+              <p class="text-3xl font-bold text-forest-900 mt-1">${m.totalMembers}</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase text-forest-500">Total Tim Inti</p>
+              <p class="text-3xl font-bold text-amberGold-600 mt-1">${m.totalCore}</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase text-forest-500">Total Anggota Reguler</p>
+              <p class="text-3xl font-bold text-forest-800 mt-1">${m.totalRegular}</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase text-forest-500">Jumlah Pengisian Masuk</p>
+              <p class="text-3xl font-bold text-forest-900 mt-1">${m.totalSubmissions}</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase text-forest-500">Belum Menyelesaikan Pengisian</p>
+              <p class="text-3xl font-bold text-red-700 mt-1">${m.incompleteMembersCount}</p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase text-forest-500">Persentase Progres Keseluruhan</p>
+              <p class="text-3xl font-bold text-forest-700 mt-1">${m.overallPercentage}%</p>
+            </div>
+          </div>
+
+          <!-- Progress Bar & Simple SVG Breakdown Chart -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-7 glass-panel rounded-3xl p-6 space-y-4">
+              <div class="flex items-center justify-between">
+                <h2 class="font-serif text-lg font-bold text-forest-900">Progress Bar Kelengkapan Anggota</h2>
+                <span class="text-xs font-bold text-forest-700">${m.completedMembersCount}/${m.totalMembers} Anggota (${m.overallPercentage}%)</span>
+              </div>
+              <div class="w-full h-4 rounded-full bg-forest-100 overflow-hidden">
+                <div class="h-full rounded-full bg-gradient-to-r from-forest-600 to-amberGold-400 transition-all duration-500" style="width: ${m.overallPercentage}%"></div>
+              </div>
+              <p class="text-xs text-forest-600 leading-relaxed">
+                Anggota dihitung selesai apabila seluruh penerima wajib sesuai kategori (7 Tim Inti untuk Reguler, atau alokasi reguler untuk Tim Inti) telah terisi.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 glass-panel rounded-3xl p-6">
+              <h2 class="font-serif text-lg font-bold text-forest-900 mb-3">Grafik Distribusi Kiriman</h2>
+              <svg viewBox="0 0 320 120" class="w-full h-28" aria-label="Grafik Distribusi Kiriman">
+                <rect x="10" y="18" width="120" height="14" rx="7" fill="#EEF5F0" />
+                <rect x="10" y="18" width="${Math.min(120, regToCoreCount * 4)}" height="14" rx="7" fill="#23583D" />
+                <text x="140" y="29" font-size="11" fill="#143625" font-weight="600">Reguler → Tim Inti: ${regToCoreCount}</text>
+
+                <rect x="10" y="48" width="120" height="14" rx="7" fill="#FEF4D4" />
+                <rect x="10" y="48" width="${Math.min(120, coreToRegCount * 4)}" height="14" rx="7" fill="#EAB308" />
+                <text x="140" y="59" font-size="11" fill="#143625" font-weight="600">Tim Inti → Reguler: ${coreToRegCount}</text>
+
+                <rect x="10" y="78" width="120" height="14" rx="7" fill="#EEF5F0" />
+                <rect x="10" y="78" width="${Math.min(120, Math.round((m.completedMembersCount / 40) * 120))}" height="14" rx="7" fill="#2E6F4E" />
+                <text x="140" y="89" font-size="11" fill="#143625" font-weight="600">Anggota Selesai: ${m.completedMembersCount}/40</text>
+              </svg>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderAdminMembers() {
+      const q = (state.adminFilters.search || '').toLowerCase().trim();
+      const filtered = ALL_MEMBERS.filter((m) => {
+        if (!q) return true;
+        return m.name.toLowerCase().includes(q) || m.role.toLowerCase().includes(q);
+      });
+
+      return `
+        <section class="glass-panel rounded-3xl p-6 sm:p-8 space-y-5 animate-fade-up">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <h1 class="font-serif text-2xl font-bold text-forest-900">Data Anggota Resmi (40 Orang)</h1>
+              <p class="text-xs sm:text-sm text-forest-600">Daftar lengkap Tim Inti (7) dan Anggota Reguler (33).</p>
+            </div>
+            <input
+              type="text"
+              value="${escapeHtml(state.adminFilters.search)}"
+              oninput="state.adminFilters.search = this.value; renderApp();"
+              placeholder="Cari nama atau jabatan..."
+              class="px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none w-full sm:w-64"
+            />
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="border-b border-forest-200 text-forest-600 uppercase text-[11px]">
+                  <th class="py-3 px-3">Peringkat</th>
+                  <th class="py-3 px-3">Nama Lengkap</th>
+                  <th class="py-3 px-3">Jabatan / Kategori</th>
+                  <th class="py-3 px-3">Kiriman Dibuat</th>
+                  <th class="py-3 px-3">Pesan Diterima</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-forest-100">
+                ${filtered.map((m) => {
+                  const sent = state.submissions.filter((s) => s.senderId === m.id).length;
+                  const recv = state.submissions.filter((s) => s.recipientId === m.id).length;
+                  return `
+                    <tr class="hover:bg-white/60">
+                      <td class="py-3 px-3 font-bold text-forest-500">#${m.rank}</td>
+                      <td class="py-3 px-3 font-bold text-forest-900">${escapeHtml(m.name)} ${m.nickname ? `<span class="text-amberGold-600 font-semibold">(${escapeHtml(m.nickname)})</span>` : ''}</td>
+                      <td class="py-3 px-3"><span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${m.category === 'TIM_INTI' ? 'bg-amberGold-100 text-amberGold-600' : 'bg-forest-100 text-forest-800'}">${escapeHtml(m.role)}</span></td>
+                      <td class="py-3 px-3 font-semibold">${sent}</td>
+                      <td class="py-3 px-3 font-semibold">${recv}</td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      `;
+    }
+
+    let editingSubmissionId = null;
+
+    function saveEditedSubmission(subId) {
+      const idx = state.submissions.findIndex((s) => s.id === subId);
+      if (idx < 0) return;
+      state.submissions[idx].positive = document.getElementById('edit-pos')?.value || '';
+      state.submissions[idx].hope = document.getElementById('edit-hope')?.value || '';
+      state.submissions[idx].impression = document.getElementById('edit-imp')?.value || '';
+      state.submissions[idx].memory = document.getElementById('edit-mem')?.value || '';
+      editingSubmissionId = null;
+      persistState();
+      showToast('Data kiriman berhasil diperbarui secara permanen.', 'success');
+      renderApp();
+    }
+
+    function deleteSubmissionWithTwoStageConfirm(subId) {
+      openTwoStageConfirm({
+        title: 'Hapus Data Pengisian',
+        stage1Message: 'Apakah Anda yakin ingin menghapus data pengisian ini? Tindakan ini akan menghilangkan catatan pesan dari database.',
+        stage2Message: 'Konfirmasi terakhir: Data yang sudah dihapus tidak dapat dikembalikan secara otomatis. Lanjutkan penghapusan permanen?',
+        onConfirmed: () => {
+          state.submissions = state.submissions.filter((s) => s.id !== subId);
+          persistState();
+          showToast('Data pengisian telah dihapus.', 'info');
+          renderApp();
+        },
+      });
+    }
+
+    function renderAdminSubmissions(fixedCategoryType = null) {
+      const f = state.adminFilters;
+      const q = (f.search || '').toLowerCase().trim();
+
+      const list = state.submissions.filter((item) => {
+        if (fixedCategoryType && item.categoryType !== fixedCategoryType) return false;
+        if (!fixedCategoryType && f.categoryFilter !== 'ALL' && item.categoryType !== f.categoryFilter) return false;
+        if (f.senderFilter !== 'ALL' && item.senderId !== f.senderFilter) return false;
+        if (f.recipientFilter !== 'ALL' && item.recipientId !== f.recipientFilter) return false;
+        if (q) {
+          const senderName = (memberById[item.senderId]?.name || '').toLowerCase();
+          const recName = (item.recipientName || '').toLowerCase();
+          const combined = `${senderName} ${recName} ${item.positive} ${item.hope} ${item.impression} ${item.memory}`.toLowerCase();
+          if (!combined.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const pageTitle =
+        fixedCategoryType === 'CORE_TO_REG'
+          ? 'Manajemen Data — Tim Inti → Anggota Reguler'
+          : fixedCategoryType === 'REG_TO_CORE'
+          ? 'Manajemen Data — Anggota Reguler → Tim Inti'
+          : 'Manajemen Data Pengisian';
+
+      return `
+        <section class="space-y-6 animate-fade-up">
+          <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h1 class="font-serif text-2xl font-bold text-forest-900">${pageTitle}</h1>
+                <p class="text-xs sm:text-sm text-forest-600">Menampilkan ${list.length} dari ${state.submissions.length} total kiriman.</p>
+              </div>
+              <div class="flex gap-2">
+                <button type="button" onclick="exportSubmissionsCsv()" class="btn-primary px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5">
+                  <i data-lucide="download" class="w-3.5 h-3.5 text-amberGold-300"></i>
+                  <span>CSV</span>
+                </button>
+                <button type="button" onclick="window.print()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white/85 border border-forest-200 text-forest-800 flex items-center gap-1.5">
+                  <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                  <span>PDF</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
+              <input
+                type="text"
+                value="${escapeHtml(f.search)}"
+                oninput="state.adminFilters.search = this.value; renderApp();"
+                placeholder="Cari nama atau isi pesan..."
+                class="px-3.5 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-xs sm:text-sm outline-none"
+              />
+              <select onchange="state.adminFilters.senderFilter = this.value; renderApp();" class="px-3.5 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-xs sm:text-sm outline-none">
+                <option value="ALL">Semua Pengirim</option>
+                ${ALL_MEMBERS.map((m) => `<option value="${m.id}" ${f.senderFilter === m.id ? 'selected' : ''}>${escapeHtml(m.name)}</option>`).join('')}
+              </select>
+              <select onchange="state.adminFilters.recipientFilter = this.value; renderApp();" class="px-3.5 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-xs sm:text-sm outline-none">
+                <option value="ALL">Semua Penerima</option>
+                ${ALL_MEMBERS.map((m) => `<option value="${m.id}" ${f.recipientFilter === m.id ? 'selected' : ''}>${escapeHtml(m.name)}</option>`).join('')}
+              </select>
+              <select onchange="state.adminFilters.categoryFilter = this.value; renderApp();" class="px-3.5 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-xs sm:text-sm outline-none">
+                <option value="ALL" ${f.categoryFilter === 'ALL' ? 'selected' : ''}>Semua Kategori Alur</option>
+                <option value="REG_TO_CORE" ${f.categoryFilter === 'REG_TO_CORE' ? 'selected' : ''}>Reguler → Tim Inti</option>
+                <option value="CORE_TO_REG" ${f.categoryFilter === 'CORE_TO_REG' ? 'selected' : ''}>Tim Inti → Reguler</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            ${
+              list.length === 0
+                ? `<div class="glass-panel rounded-3xl p-8 text-center text-sm text-forest-600">Belum ada data pengisian yang sesuai dengan filter.</div>`
+                : list.map((item) => {
+                    const sender = memberById[item.senderId];
+                    const isEditing = editingSubmissionId === item.id;
+                    return `
+                      <div class="glass-card rounded-3xl p-5 sm:p-6 border border-white/90 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-forest-100 pb-3">
+                          <div class="text-xs sm:text-sm">
+                            <span class="font-bold text-forest-900">Pengirim:</span> ${escapeHtml(sender?.name || item.senderId)}
+                            <span class="mx-2 text-amberGold-600 font-bold">→</span>
+                            <span class="font-bold text-forest-900">Penerima:</span> ${escapeHtml(item.recipientName)}
+                          </div>
+                          <div class="flex items-center gap-2">
+                            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-forest-100 text-forest-800">${escapeHtml(item.status)}</span>
+                            <button type="button" onclick="editingSubmissionId = ${isEditing ? 'null' : `'${item.id}'`}; renderApp();" class="px-3 py-1 rounded-lg text-xs font-semibold bg-white border border-forest-200 hover:bg-forest-50">
+                              ${isEditing ? 'Tutup Edit' : 'Edit'}
+                            </button>
+                            <button type="button" onclick="deleteSubmissionWithTwoStageConfirm('${item.id}')" class="px-3 py-1 rounded-lg text-xs font-semibold bg-red-50 text-red-700 border border-red-200 hover:bg-red-100">
+                              Hapus
+                            </button>
+                          </div>
+                        </div>
+
+                        ${
+                          isEditing
+                            ? `
+                              <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                                <div>
+                                  <label class="font-bold text-forest-800 block mb-1">Apresiasi Positif</label>
+                                  <textarea id="edit-pos" rows="3" class="w-full p-2.5 rounded-xl bg-white border border-forest-200">${escapeHtml(item.positive)}</textarea>
+                                </div>
+                                <div>
+                                  <label class="font-bold text-forest-800 block mb-1">Harapan Semester 2</label>
+                                  <textarea id="edit-hope" rows="3" class="w-full p-2.5 rounded-xl bg-white border border-forest-200">${escapeHtml(item.hope)}</textarea>
+                                </div>
+                                <div>
+                                  <label class="font-bold text-forest-800 block mb-1">Kesan dan Pesan</label>
+                                  <textarea id="edit-imp" rows="2" class="w-full p-2.5 rounded-xl bg-white border border-forest-200">${escapeHtml(item.impression)}</textarea>
+                                </div>
+                                <div>
+                                  <label class="font-bold text-forest-800 block mb-1">Cerita yang Membekas</label>
+                                  <textarea id="edit-mem" rows="2" class="w-full p-2.5 rounded-xl bg-white border border-forest-200">${escapeHtml(item.memory)}</textarea>
+                                </div>
+                              </div>
+                              <div class="flex justify-end">
+                                <button type="button" onclick="saveEditedSubmission('${item.id}')" class="btn-primary px-4 py-2 rounded-xl text-xs font-bold">
+                                  Simpan Perubahan Data
+                                </button>
+                              </div>
+                            `
+                            : `
+                              <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+                                <div class="bg-forest-50/70 rounded-xl p-3">
+                                  <p class="font-bold text-forest-800 text-xs mb-1">Apresiasi Positif</p>
+                                  <p class="text-forest-700 whitespace-pre-line">${escapeHtml(item.positive || '-')}</p>
+                                </div>
+                                <div class="bg-amberGold-100/45 rounded-xl p-3">
+                                  <p class="font-bold text-forest-800 text-xs mb-1">Harapan di Semester 2</p>
+                                  <p class="text-forest-700 whitespace-pre-line">${escapeHtml(item.hope || '-')}</p>
+                                </div>
+                                <div class="bg-white/75 rounded-xl p-3 border border-forest-100">
+                                  <p class="font-bold text-forest-800 text-xs mb-1">Kesan dan Pesan</p>
+                                  <p class="text-forest-700 whitespace-pre-line">${escapeHtml(item.impression || '—')}</p>
+                                </div>
+                                <div class="bg-white/75 rounded-xl p-3 border border-forest-100">
+                                  <p class="font-bold text-forest-800 text-xs mb-1">Cerita yang Membekas</p>
+                                  <p class="text-forest-700 whitespace-pre-line">${escapeHtml(item.memory || '—')}</p>
+                                </div>
+                              </div>
+                            `
+                        }
+                      </div>
+                    `;
+                  }).join('')
+            }
+          </div>
+        </section>
+      `;
+    }
+
+    function exportSubmissionsCsv() {
+      const headers = [
+        'ID Pengiriman',
+        'Pengirim',
+        'Penerima',
+        'Kategori Alur',
+        'Apresiasi Positif',
+        'Harapan Semester 2',
+        'Kesan dan Pesan',
+        'Cerita yang Membekas',
+        'Waktu Kirim',
+        'Status',
+      ];
+      const rows = state.submissions.map((s) => [
+        s.id,
+        memberById[s.senderId]?.name || s.senderId,
+        s.recipientName,
+        s.categoryType,
+        s.positive,
+        s.hope,
+        s.impression,
+        s.memory,
+        s.submittedAt,
+        s.status,
+      ]);
+
+      const csvContent =
+        '\uFEFF' +
+        [headers, ...rows]
+          .map((row) => row.map((cell) => `"${String(cell || '').replace(/"/g, '""')}"`).join(','))
+          .join('\n');
+
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `a-letter-to-remember-osis-alchasanah-${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('File CSV berhasil diunduh.', 'success');
+    }
+
+    function handleCustomLogoUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      if (file.size > 1.5 * 1024 * 1024) {
+        showToast('Ukuran file logo maksimal 1.5 MB.', 'error');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.settings.customLogoDataUrl = reader.result;
+        persistState();
+        renderHeaderAndChrome();
+        renderApp();
+        showToast('Logo berhasil diperbarui dan disimpan.', 'success');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveWebsiteSettingsForm(event, scheduleOnly = false) {
+      event.preventDefault();
+      const s = state.settings;
+
+      if (!scheduleOnly) {
+        s.programName = document.getElementById('cfg-programName')?.value.trim() || 'A LETTER TO REMEMBER';
+        s.schoolName = document.getElementById('cfg-schoolName')?.value.trim() || 'SMP Al-Chasanah';
+        s.programDescription = document.getElementById('cfg-programDescription')?.value.trim() || '';
+        s.submissionStatus = document.getElementById('cfg-submissionStatus')?.value || 'OPEN';
+        s.submissionStartDate = document.getElementById('cfg-submissionStartDate')?.value || '';
+        s.submissionEndDate = document.getElementById('cfg-submissionEndDate')?.value || '';
+        s.announcement = document.getElementById('cfg-announcement')?.value || '';
+        s.websiteActive = document.getElementById('cfg-websiteActive')?.value === 'true';
+        s.collectiveCoreStatement.positiveAppreciation =
+          document.getElementById('cfg-corePositive')?.value.trim() || s.collectiveCoreStatement.positiveAppreciation;
+        s.collectiveCoreStatement.semester2Hope =
+          document.getElementById('cfg-coreHope')?.value.trim() || s.collectiveCoreStatement.semester2Hope;
+      }
+
+      s.resultsStatus = document.getElementById('cfg-resultsStatus')?.value || s.resultsStatus;
+      s.resultsOpenAt = document.getElementById('cfg-resultsOpenAt')?.value || s.resultsOpenAt;
+      s.resultsCloseAt = document.getElementById('cfg-resultsCloseAt')?.value || s.resultsCloseAt;
+      s.timezone = 'Asia/Jakarta';
+      state.announcementDismissed = false;
+
+      persistState();
+      renderHeaderAndChrome();
+      showToast('Pengaturan website & jadwal akses telah disimpan secara permanen.', 'success');
+      renderApp();
+    }
+
+    function renderAdminSettings(scheduleOnly = false) {
+      const s = state.settings;
+      return `
+        <section class="max-w-4xl mx-auto glass-panel rounded-3xl p-6 sm:p-8 space-y-6 animate-fade-up">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amberGold-600">
+              ${scheduleOnly ? 'Pengaturan Jadwal Akses' : 'Pengaturan Website'}
+            </span>
+            <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900 mt-1">
+              ${scheduleOnly ? 'Jadwal Pembukaan & Penutupan Halaman Hasil' : 'Konfigurasi Program & Identitas Website'}
+            </h1>
+            <p class="text-xs sm:text-sm text-forest-600 mt-1">
+              Semua perubahan berlaku langsung dan tersimpan secara permanen (Zona waktu: Asia/Jakarta).
+            </p>
+          </div>
+
+          <form onsubmit="saveWebsiteSettingsForm(event, ${scheduleOnly})" class="space-y-6">
+            ${
+              !scheduleOnly
+                ? `
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <label for="cfg-programName" class="block text-xs font-bold uppercase text-forest-700 mb-1">Nama Program</label>
+                      <input id="cfg-programName" type="text" value="${escapeHtml(s.programName)}" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none" />
+                    </div>
+                    <div>
+                      <label for="cfg-schoolName" class="block text-xs font-bold uppercase text-forest-700 mb-1">Nama Sekolah</label>
+                      <input id="cfg-schoolName" type="text" value="${escapeHtml(s.schoolName)}" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="cfg-programDescription" class="block text-xs font-bold uppercase text-forest-700 mb-1">Deskripsi Program</label>
+                    <textarea id="cfg-programDescription" rows="2" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none">${escapeHtml(s.programDescription)}</textarea>
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                      <label for="cfg-submissionStatus" class="block text-xs font-bold uppercase text-forest-700 mb-1">Status Penerimaan Pengisian</label>
+                      <select id="cfg-submissionStatus" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none">
+                        <option value="OPEN" ${s.submissionStatus === 'OPEN' ? 'selected' : ''}>Dibuka (OPEN)</option>
+                        <option value="CLOSED" ${s.submissionStatus === 'CLOSED' ? 'selected' : ''}>Ditutup (CLOSED)</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="cfg-submissionStartDate" class="block text-xs font-bold uppercase text-forest-700 mb-1">Tanggal Mulai Pengisian</label>
+                      <input id="cfg-submissionStartDate" type="date" value="${escapeHtml(s.submissionStartDate)}" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none" />
+                    </div>
+                    <div>
+                      <label for="cfg-submissionEndDate" class="block text-xs font-bold uppercase text-forest-700 mb-1">Tanggal Penutupan Pengisian</label>
+                      <input id="cfg-submissionEndDate" type="date" value="${escapeHtml(s.submissionEndDate)}" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                      <label for="cfg-websiteActive" class="block text-xs font-bold uppercase text-forest-700 mb-1">Status Website</label>
+                      <select id="cfg-websiteActive" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none">
+                        <option value="true" ${s.websiteActive ? 'selected' : ''}>Aktif</option>
+                        <option value="false" ${!s.websiteActive ? 'selected' : ''}>Tidak Aktif</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="cfg-logoUpload" class="block text-xs font-bold uppercase text-forest-700 mb-1">Unggah / Ganti Logo Kustom</label>
+                      <div class="flex items-center gap-2">
+                        <input id="cfg-logoUpload" type="file" accept="image/*" onchange="handleCustomLogoUpload(event)" class="text-xs text-forest-700 flex-1" />
+                        ${
+                          s.customLogoDataUrl
+                            ? `<button type="button" onclick="state.settings.customLogoDataUrl=null; persistState(); renderHeaderAndChrome(); renderApp();" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-red-50 text-red-700 border border-red-200">Reset</button>`
+                            : ''
+                        }
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="cfg-announcement" class="block text-xs font-bold uppercase text-forest-700 mb-1">Pesan Pengumuman</label>
+                    <textarea id="cfg-announcement" rows="2" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none">${escapeHtml(s.announcement)}</textarea>
+                  </div>
+
+                  <div class="glass-card rounded-2xl p-4 space-y-3 border border-forest-100">
+                    <p class="text-xs font-bold uppercase tracking-wider text-forest-800">
+                      Pernyataan Kolektif Resmi Tim Inti (Dirangkum oleh Zein atas nama TIM INTI OSIS SMP AL-CHASANAH)
+                    </p>
+                    <div>
+                      <label for="cfg-corePositive" class="block text-xs font-semibold text-forest-700 mb-1">Apresiasi Positif Kolektif</label>
+                      <textarea id="cfg-corePositive" rows="2" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-forest-200 text-xs sm:text-sm outline-none">${escapeHtml(s.collectiveCoreStatement.positiveAppreciation)}</textarea>
+                    </div>
+                    <div>
+                      <label for="cfg-coreHope" class="block text-xs font-semibold text-forest-700 mb-1">Harapan di Semester 2 Kolektif</label>
+                      <textarea id="cfg-coreHope" rows="2" class="w-full px-3.5 py-2 rounded-xl bg-white/90 border border-forest-200 text-xs sm:text-sm outline-none">${escapeHtml(s.collectiveCoreStatement.semester2Hope)}</textarea>
+                    </div>
+                  </div>
+                `
+                : ''
+            }
+
+            <!-- Schedule & Access Control Fields -->
+            <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-4 border border-amberGold-200/80">
+              <p class="text-xs font-bold uppercase tracking-wider text-amberGold-600">
+                Pengaturan Akses Halaman Hasil (THE COLLECTION — Asia/Jakarta)
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                  <label for="cfg-resultsStatus" class="block text-xs font-bold uppercase text-forest-700 mb-1">Status Halaman Hasil</label>
+                  <select id="cfg-resultsStatus" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none">
+                    <option value="SCHEDULED" ${s.resultsStatus === 'SCHEDULED' ? 'selected' : ''}>Mengikuti Jadwal</option>
+                    <option value="FORCE_OPEN" ${s.resultsStatus === 'FORCE_OPEN' ? 'selected' : ''}>Buka Sekarang</option>
+                    <option value="CLOSED" ${s.resultsStatus === 'CLOSED' ? 'selected' : ''}>Tutup / Kunci</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="cfg-resultsOpenAt" class="block text-xs font-bold uppercase text-forest-700 mb-1">Tanggal &amp; Jam Pembukaan (WIB)</label>
+                  <input id="cfg-resultsOpenAt" type="datetime-local" value="${escapeHtml(s.resultsOpenAt)}" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none" />
+                </div>
+                <div>
+                  <label for="cfg-resultsCloseAt" class="block text-xs font-bold uppercase text-forest-700 mb-1">Tanggal &amp; Jam Penutupan (WIB)</label>
+                  <input id="cfg-resultsCloseAt" type="datetime-local" value="${escapeHtml(s.resultsCloseAt)}" class="w-full px-4 py-2.5 rounded-xl bg-white/90 border border-forest-200 text-sm outline-none" />
+                </div>
+              </div>
+            </div>
+
+            <div class="flex justify-end">
+              <button type="submit" class="btn-primary px-7 py-3 rounded-2xl text-sm font-bold flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-amberGold-300"></i>
+                <span>Simpan Pengaturan Permanen</span>
+              </button>
+            </div>
+          </form>
+        </section>
+      `;
+    }
+
+    /**
+     * =========================================================================
+     * 7. MAIN ROUTER & INITIALIZATION
+     * =========================================================================
+     */
+    function renderApp() {
+      renderHeaderAndChrome();
+      const main = document.getElementById('appMain');
+      let html = '';
+
+      switch (state.route) {
+        case 'tentang':
+          html = renderTentangProgram();
+          break;
+        case 'pengisian':
+          html = renderMulaiPengisian();
+          break;
+        case 'progres':
+          html = renderProgresPengisian();
+          break;
+        case 'hasil':
+          html = renderLihatHasil();
+          break;
+        case 'informasi':
+          html = renderInformasiProgram();
+          break;
+        case 'admin-login':
+          html = renderAdminLogin();
+          break;
+        case 'admin-dashboard':
+          html = state.adminAuth.authenticated ? renderAdminDashboard() : renderAdminLogin();
+          break;
+        case 'admin-anggota':
+          html = state.adminAuth.authenticated ? renderAdminMembers() : renderAdminLogin();
+          break;
+        case 'admin-pengisian':
+        case 'admin-laporan':
+          html = state.adminAuth.authenticated ? renderAdminSubmissions(null) : renderAdminLogin();
+          break;
+        case 'admin-tim-inti':
+          html = state.adminAuth.authenticated ? renderAdminSubmissions('REG_TO_CORE') : renderAdminLogin();
+          break;
+        case 'admin-reguler':
+          html = state.adminAuth.authenticated ? renderAdminSubmissions('CORE_TO_REG') : renderAdminLogin();
+          break;
+        case 'admin-pengaturan':
+          html = state.adminAuth.authenticated ? renderAdminSettings(false) : renderAdminLogin();
+          break;
+        case 'admin-jadwal':
+          html = state.adminAuth.authenticated ? renderAdminSettings(true) : renderAdminLogin();
+          break;
+        case 'beranda':
+        default:
+          html = renderBeranda();
+          break;
+      }
+
+      main.innerHTML = html;
+      lucide.createIcons();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderApp();
+    });
+  </script>
+</body>
+</html>
